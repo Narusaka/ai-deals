@@ -4,13 +4,15 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 60 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 69 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Croli 免费 9100 积分跑 Opus | 注册100+装客户端2000+签到100/天+前7天1000/天 | 公测期 | [去领取](https://croli.net) |
+| Grok for Startups 半年免费额度 | 有产品官网+同域名邮箱就能申请，人工审核 | 长期 | [去领取](https://grok.com/startups) |
 | Inferaft 免费档每天 500 万 DeepSeek tokens | 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens | 2027-03-30 | [去领取](https://inferaft.com/pricing) |
 | Claude 圣诞双倍额度 + 手动重置一次 | 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置 | 2027-01-04 08:00 | [去领取](https://claude.ai/settings/usage) |
 | Claude Duet 每周 500 美元额度 | 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6 | 未注明 | [去领取](https://claude.ai/duet) |
@@ -31,6 +33,11 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Termius 学生免费 Pro+Team 全部功能 | GitHub 学生包免费 SSH 客户端，多设备同步 | 长期 | [去领取](https://termius.com/education) |
+| Grok for Builders 免费 Ultra 会员 | 开发者/开源维护者申请，每月 200 美元 Ultra | 长期 | [去领取](https://grok.com/builders) |
+| 听课免费领 1 个月 Claude Max | Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码 | 2027-01-08 | [去领取](https://luma.com/elt7174s) |
+| Revolut 免费送 ChatGPT Go 3-12 个月 | 免费账户 3 个月，Metal/Ultra 12 个月，Ultra 还送好友一年 | 2027-07-29 | [去领取](https://help.revolut.com/help/profile-and-plan/my-plan-benefits/promotions-and-free-trials/question-chatgpt-3m-promotion/) |
+| Master.dev 学生免费 6 个月前端课程 | GitHub 学生包免费学 HTML/CSS/JS/React/Vue 全部课程 | 长期 | [去领取](https://frontendmasters.com/welcome/github-student-developers/) |
 | GitHub 学生免费 Copilot Pro | 验证学生身份免费使用 Copilot，激活可能等几天 | 长期 | [去领取](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) |
 | Claude Pro 免费体验 7 天（邀请） | Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领 | 未注明 | [去领取](https://support.claude.com/en/articles/19096155) |
 | Datadog 学生版免费两年（GitHub 学生包） | 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡 | 长期 | [去领取](https://studentpack.datadoghq.com) |
@@ -86,6 +93,8 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Talkatone 免费美国手机号 | Wi-Fi 免费拿美国号，偶尔发消息保活 | 长期 | [去领取](https://www.talkatone.com/) |
+| TextNow 免费美国 +1 手机号 | 装 App 或网页连 Wi-Fi 送美加号，收发短信 | 长期 | [去领取](https://www.textnow.com/) |
 | 年底过期积分短信兑话费（移动/联通/电信） | 三家运营商积分年底过期，短信指令直接兑话费 | 2026-12-31 | [去领取](https://linux.do/t/topic/3405684) |
 | 中国广电每月 50GB 流量 | 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准） | 2026-12-31 | [去领取](https://www.10099.com.cn/) |
 
