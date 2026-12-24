@@ -1,0 +1,635 @@
+[
+ {
+  "id": "sensenova-token-plan",
+  "title": "商汤 SenseNova Token Plan 公测免费",
+  "cat": "领 Token",
+  "desc": "公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型",
+  "url": "https://www.sensenova.cn/en/token-plan",
+  "deadline": "公测期",
+  "note": "公测结束转付费档；可接 Hermes Agent/OpenClaw",
+  "detail": "领取：商汤 Token Plan 页点 Get started 注册建 key。公测档 ¥0/月，含 SenseNova 6.9 Flash 与 U1.6 Lite，原生多模态，可与 Hermes Agent、OpenClaw 等工具衔接。注意公测结束后 Lite/Pro 付费档上线，免费档是否保留未注明。",
+  "date": "2026-12-24",
+  "tags": []
+ },
+ {
+  "id": "datadog-student",
+  "title": "Datadog 学生版免费两年（GitHub 学生包）",
+  "cat": "会员限免",
+  "desc": "服务器与应用监控：10 台主机、500GB 日志/月，免绑卡",
+  "url": "https://studentpack.datadoghq.com",
+  "note": "需 GitHub 学生包；账号固定 US5 区域",
+  "detail": "领取：先通过 GitHub Student Developer Pack 验证，再到 Datadog 学生页注册。额度：10 台主机 Infrastructure+APM、每月 500GB 日志、50 个容器，指标保留 15 个月。免绑卡，非商业项目，在读期间免费最多两年，可续期。注意学生账号统一建在 US5 区域，建好后不能迁移。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生",
+   "免绑卡"
+  ],
+  "deadline": "长期"
+ },
+ {
+  "id": "carrier-points-2026",
+  "title": "年底过期积分短信兑话费（移动/联通/电信）",
+  "cat": "话费流量",
+  "desc": "三家运营商积分年底过期，短信指令直接兑话费",
+  "url": "https://linux.do/t/topic/3405684",
+  "deadline": "2026-12-31",
+  "note": "电信短信没回音时改走中国电信 App 积分商城",
+  "detail": "兑换：移动 HF 发 10658999，或移动 App-我的-Ai豆-积分商城-话费专区；联通 JFJF#Q 发 10010；电信 JFDH 或 JF 发 10001，短信没回音改走中国电信 App 积分商城。积分年底过期，尽快兑。",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "1password-student",
+  "title": "1Password 学生免费（GitHub 学生包）",
+  "cat": "会员限免",
+  "desc": "密码管理器含 Developer Tools，GitHub 学生包成员免费领",
+  "url": "https://education.github.com/pack",
+  "deadline": "长期",
+  "note": "GitHub 页写免费两年、1Password 页写一年，以领取确认页为准",
+  "detail": "领取：先通过 GitHub 学生包验证，再从学生包页领取 1Password。GitHub 写免费两年、1Password 开发者页写免费一年，确认页显示几年以几年为准。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "heroku-student",
+  "title": "Heroku 学生每月 13 美元额度 × 24 个月",
+  "cat": "云算力",
+  "desc": "GitHub 学生包成员领平台额度，可开不休眠 Basic 应用",
+  "url": "https://www.heroku.com/github-students/",
+  "deadline": "长期",
+  "note": "额度按获批当月 1 日起算、过期不结转，建议月初申请；无固定公网 IP",
+  "detail": "领取：先通过 GitHub 学生包，再在 Heroku 学生页申请，每月 13 美元平台额度、连续 24 个月。Basic 档 7 美元/月、512MB、不休眠，可 24 小时运行网站/机器人/API；Eco 档会休眠。无固定公网 IP、不能 SSH 或任意开端口，出口 IP 会变化。额度月初起算不结转，建议月初申请。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "figma-edu",
+  "title": "Figma 教育版免费 Professional 档",
+  "cat": "会员限免",
+  "desc": "学生验证教育身份免费 Pro 档，含 Figma Make AI 工具",
+  "url": "https://www.figma.com/education/",
+  "deadline": "长期",
+  "note": "13 岁以上学生自助申请验证教育身份",
+  "detail": "领取：Figma 教育页申请 Education Plan，验证教育身份后免费使用 Professional 档，含 Figma Make 的 AI 工具包。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "jetbrains-student",
+  "title": "JetBrains 学生包免费 10 款 IDE 完整版",
+  "cat": "会员限免",
+  "desc": "IntelliJ IDEA、PyCharm 等完整版，在读免费，免绑卡",
+  "url": "https://www.jetbrains.com/academy/student-pack/",
+  "deadline": "长期",
+  "note": "只限非商业教育用途，每年续期；可用学校邮箱/ISIC/GitHub 学生包验证",
+  "detail": "领取：JetBrains Student Pack 页提交学校邮箱、ISIC/ITIC 卡或 GitHub 学生包验证，授权只限非商业教育用途，在读期间每年续期。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "godaddy-edu",
+  "title": "GoDaddy 学生免费 .com 域名两年",
+  "cat": "域名",
+  "desc": "参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡",
+  "url": "https://www.godaddy.com/en/godaddy-for-good/empower",
+  "deadline": "长期",
+  "note": "兑换须在 Goodstack 验证后 60 天内或验证当年年底前，以先到者为准；年底验证窗口只剩几天，建议 1 月再验证",
+  "detail": "领取：在 GoDaddy Empower 页提交 Goodstack 学生验证，通过后兑换一个标准价 .com 域名，免费两年免绑卡。兑换窗口为验证后 60 天内或验证当年年底前先到者，年底验证只剩几天，1 月验证窗口完整。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "deepgram",
+  "title": "Deepgram 新账号送 200 美元额度",
+  "cat": "领 Token",
+  "desc": "语音 API 新账号送 200 美元免费额度，免绑卡不过期",
+  "url": "https://deepgram.com/pricing",
+  "deadline": "长期",
+  "note": "免绑卡，额度不过期",
+  "detail": "领取：注册 Deepgram 新账号即得 200 美元额度，约够 700 多小时 Nova-3 语音转文字。免绑卡，额度不过期，用完再按量付费。",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "notion-edu",
+  "title": "Notion 个人教育版学生免费",
+  "cat": "会员限免",
+  "desc": "高校学生凭学校邮箱免费升级 Notion Education Plan",
+  "url": "https://www.notion.com/en-gb/help/notion-for-education",
+  "deadline": "长期",
+  "note": "每个学校邮箱只能为一个工作区领取一次，免绑卡",
+  "detail": "领取：用学校邮箱注册或绑定 Notion，在设置里升级 Education Plan。每个学校邮箱只能领一个工作区，先定好要长期用的那个再领。",
+  "date": "2026-12-23",
+  "tags": [
+   "我是学生"
+  ]
+ },
+ {
+  "id": "aws-free",
+  "title": "AWS Free Plan 最高 200 美元额度",
+  "cat": "云算力",
+  "desc": "注册送 100 美元，做任务再得最高 100 美元，6 个月有效",
+  "url": "https://aws.amazon.com/free",
+  "deadline": "长期",
+  "note": "额度用完或 6 个月到期自动关户，不扣费；多数免绑卡",
+  "detail": "领取：注册 AWS 选 Free plan，立即得 100 美元额度，控制台做 5 个入门活动再得最高 100 美元。6 个月或额度用完自动关户，不会扣卡。2 核 4G 大约能跑 2 到 3 个月。",
+  "date": "2026-12-23",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "gcp-free",
+  "title": "Google Cloud 永久免费 e2-micro",
+  "cat": "云算力",
+  "desc": "Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区",
+  "url": "https://cloud.google.com/free",
+  "deadline": "长期",
+  "note": "需绑卡；公网 IPv4 约 3.65 美元/月，出站免费流量仅 1GB/月",
+  "detail": "领取：注册 Google Cloud 后在 us-west1、us-central1、us-east1 三个美国区域之一开 e2-micro，2 共享核 1G、30G 标准盘，永久免费。坑：公网 IPv4 按小时收费约 3.65 美元/月，免费出站流量只有 1GB/月，选错区域直接计费。",
+  "date": "2026-12-23",
+  "img": "https://cloud.google.com/_static/cloud/images/social-icon-google-cloud-1200-630.png",
+  "tags": [
+   "需绑卡"
+  ]
+ },
+ {
+  "id": "tencent-openclaw",
+  "title": "腾讯云 OpenClaw 服务器免费一个月",
+  "cat": "云算力",
+  "desc": "腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月",
+  "url": "https://cloud.tencent.com/act/pro/datamigration",
+  "deadline": "未注明，每日限量",
+  "note": "续期需完成数据迁移并在活动页领取奖励",
+  "detail": "领取：在腾讯云活动页领取 AI 型套餐，内含模型使用额度，不用额外配置模型。首月免费；完成数据迁移后回活动页点领取奖励，再续三个月。每日限量，国内网络访问。",
+  "date": "2026-12-23",
+  "img": "https://dscache.tencent-cloud.cn/upload/uploader/cloud-a5648ed4f076e66dbc61fc2c3f54e8ac89a54c28.webp"
+ },
+ {
+  "id": "gear-pro",
+  "title": "Gear 浏览器 Pro 一年免费",
+  "cat": "会员限免",
+  "desc": "iOS 极客浏览器七周年送 1000 枚一年 Pro 兑换码，支持扩展和油猴脚本",
+  "url": "https://apps.apple.com/app/id1458962238",
+  "deadline": "2027-01-01",
+  "note": "限 1000 枚先到先得，到期不自动续费",
+  "detail": "领取：先在 App Store 下载 Gear 浏览器，再打开兑换链接用优惠码 V2EX26 开通一年 Pro。高级版可用开发者工具、智能翻译等功能。新老用户都能用，到期不自动续期。",
+  "date": "2026-12-23",
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/7d/9e/ff7d9ea2-a3c2-be4a-c01f-0dd20f6285eb/Placeholder.mill/1200x630wa.jpg"
+ },
+ {
+  "id": "codex-oss",
+  "title": "开源维护者免费 6 个月 ChatGPT Pro",
+  "cat": "会员限免",
+  "desc": "OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro",
+  "url": "https://developers.openai.com/community/codex-for-oss",
+  "deadline": "未注明",
+  "note": "门槛高，需是被广泛使用项目的核心维护者，申请审核制",
+  "detail": "领取：在官方页提交申请，说明你维护的开源项目和影响力。对象是核心维护者或维护被广泛使用公开项目的人；项目不符合标准但对生态重要，也可以在申请时说明理由。审核通过后得 6 个月免费 ChatGPT Pro。",
+  "date": "2026-12-23",
+  "img": "https://developers.openai.com/open-graph.png"
+ },
+ {
+  "id": "avatar-dlc",
+  "title": "《降世神通：传奇》塔加 DLC 免费",
+  "cat": "游戏限免",
+  "desc": "各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留",
+  "url": "https://store.steampowered.com",
+  "deadline": "2026-12-27",
+  "note": "需拥有本体游戏，在对应平台商店领取",
+  "detail": "领取：在 Steam、PlayStation、Xbox 或任天堂商店搜索《降世神通：传奇》塔加 DLC，12 月 27 日前免费领取，之后 6.99 美元。需拥有本体游戏才能使用。",
+  "date": "2026-12-23",
+  "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956"
+ },
+ {
+  "id": "steam-indie-free",
+  "title": "Steam 两款独立游戏限时免费",
+  "cat": "游戏限免",
+  "desc": "《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元",
+  "url": "https://store.steampowered.com",
+  "deadline": "2026-12-24",
+  "note": "在 Steam 搜索游戏名，点添加到账户即可永久保留",
+  "detail": "领取：在 Steam 商店分别搜索 Farmer Pug Dash 和 Escape Initiative，点添加到账户即可永久入库。两款都是 2020 年独立游戏，12 月 24 日恢复原价 2.99 美元，窗口约 24 小时。",
+  "date": "2026-12-23",
+  "img": "https://shared.fastly.steamstatic.com/store_item_assets/steam/clusters/seasonalsales/abee02b9e86b7bfe8b48db81/c4bc9c971cac6f5daf955d52ff687a3a2bb2a5e5/share_image_english.jpg?t=1797545956"
+ },
+ {
+  "id": "prey-lenovo",
+  "title": "Steam《掠食 Prey》免费 Key",
+  "cat": "游戏限免",
+  "desc": "联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得",
+  "url": "https://gaming.lenovo.com",
+  "deadline": "2026-12-24 01:00 开始，领完为止",
+  "note": "需 Legion 社区账号和邮箱验证的 Twitch 账号，流程较绕",
+  "detail": "领取：北京时间 12 月 24 日 01:00 开始，在联想 Legion Gaming Community 活动页领兑换券，再到 Gamesplanet 用 Lenovo ID 换 Steam Key，最后在 Steam 激活。共 9500 个，先到先得，上次同类活动约 30 分钟领完。需提前备好 Legion 社区账号和邮箱验证过的 Twitch 账号。",
+  "date": "2026-12-23",
+  "img": "https://cdn.akamai.steamstatic.com/steam/apps/480490/header.jpg"
+ },
+ {
+  "id": "dl-new",
+  "title": "dl.new 每周 1000 万 DeepSeek Token",
+  "cat": "领 Token",
+  "desc": "GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡",
+  "url": "https://dl.new/free",
+  "deadline": "常驻免费档",
+  "note": "按 95.5% 缓存命中折算，官方估算约够每周 100-130 次 Agent 请求",
+  "date": "2026-12-23",
+  "detail": "领取：打开官网用 GitHub 账号登录即可开通免费档，无需绑卡。额度每周重置，1000 万 tokens 按高缓存命中折算，实际可用量取决于请求缓存率；适合跑 Agent 类任务，普通对话消耗会更快。注意这是第三方服务，敏感代码和密钥不要发。",
+  "img": "https://dl.new/og.png?v=14",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "x-premium-trial",
+  "title": "X Premium 蓝V 14 天免费试用",
+  "cat": "会员限免",
+  "desc": "月付 Premium 档 14 天免费试用，含蓝V认证权益",
+  "url": "https://x.com/i/premium_sign_up",
+  "deadline": "未注明",
+  "note": "需绑卡验卡，试用后 30 美元/月自动续费，提前 24 小时取消；试用中取消权益立刻失效",
+  "date": "2026-12-23",
+  "detail": "领取：在 X 订阅页选月付 Premium 档，页面显示 14 天 $0 试用时再确认；年付视图没有试用。需绑卡验卡，可能有约 1 美元预授权。试用后 30 美元/月自动续费，务必在到期前至少 24 小时取消；试用期间提前取消权益会立刻失效，建议第 12-13 天再取消。",
+  "tags": [
+   "需绑卡"
+  ]
+ },
+ {
+  "id": "github-student",
+  "title": "GitHub 学生包免费域名一年",
+  "cat": "域名",
+  "desc": "学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益",
+  "url": "https://education.github.com/pack",
+  "deadline": "常驻免费档",
+  "note": "需在读证明与学校邮箱，申请时需分享位置；域名第二年续费收费，注意关自动续费",
+  "date": "2026-12-23",
+  "tags": [
+   "我是学生"
+  ],
+  "detail": "领取：先在 GitHub Education 申请学生验证，需学校邮箱和在读证明（学生证/课表/在读证明，带日期），申请时要分享位置。通过后在学生包里分别领取 Namecheap 的 .me、.TECH 的 .tech、Name.com 的 .dev 等域名各免费一年。注意域名第二年续费收费，领完关掉自动续费；Name.com 账号要用唯一邮箱。",
+  "img": "https://education.github.com/assets/pack/opengraph-image-353bc5f30b356a74d47fbb47ee72ae498e80ed437c4c31ec0da09f42251147df.png"
+ },
+ {
+  "id": "azure-student",
+  "title": "Azure 学生档 100 美元额度免绑卡",
+  "cat": "云算力",
+  "desc": "学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月",
+  "url": "https://azure.microsoft.com/en-us/free/students",
+  "deadline": "常驻免费档",
+  "note": "需满 18 岁全日制在读，学校邮箱验证；额度用完停机不扣费",
+  "date": "2026-12-23",
+  "tags": [
+   "我是学生",
+   "免绑卡"
+  ],
+  "detail": "领取：满 18 岁全日制在读，用学校邮箱验证即可，免绑卡。100 美元额度 12 个月内可用，另外含免费服务：B1s/B2ats 虚拟机每月 750 小时、托管磁盘、15GB 带宽等。额度用完订阅停机，不会扣费。注意香港区可能选不了 B1s，可用同为免费额度的 B2ats。"
+ },
+ {
+  "id": "megaseek",
+  "title": "MegaSeek 每日 1 亿 Token",
+  "cat": "领 Token",
+  "desc": "每天 1 亿免费 tokens，免绑卡，OpenAI 兼容，仅 deepseek-v4.1-flash，UTC 0 点重置",
+  "url": "https://megaseek.dev/pricing",
+  "deadline": "常驻免费档",
+  "note": "非官方中转，请求经其服务器，敏感内容慎发",
+  "date": "2026-12-23",
+  "detail": "领取：邮箱注册后在控制台创建 API Key，OpenAI 兼容接口接入。每日 1 亿 tokens 仅限 deepseek-v4.1-flash 模型，UTC 0 点重置，超限返回 429。注意这是非官方中转，请求会经过其服务器，敏感内容慎发，稳定性自担。",
+  "img": "https://megaseek.dev/og.png",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "vaaya",
+  "title": "Vaaya 免费 API 每日 20 万 Token",
+  "cat": "领 Token",
+  "desc": "GitHub 登录领取，每日 200,000 tokens，30 次/分钟，OpenAI 兼容",
+  "url": "https://vaaya.ai/free-llm-api",
+  "deadline": "常驻免费档",
+  "note": "GitHub 账号需满 90 天，印度时间午夜重置",
+  "date": "2026-12-23",
+  "detail": "领取：用 GitHub 账号登录领取免费 API Key，账号需满 90 天。每日 20 万 tokens、30 次/分钟，含 DeepSeek、GPT-OSS、Gemma 等模型，OpenAI 兼容接口。额度按印度时间午夜重置。",
+  "img": "https://vaaya.ai/og.webp?v=8721dc4b"
+ },
+ {
+  "id": "keenable",
+  "title": "Keenable 免费搜索 API 额度",
+  "cat": "领 Token",
+  "desc": "给 AI Agent 用的网页搜索 API，免费额度 $400 / 10 万次请求，免绑卡",
+  "url": "https://app.keenable.ai",
+  "deadline": "常驻免费档",
+  "note": "邮箱注册，免密码登录",
+  "date": "2026-12-22",
+  "detail": "领取：邮箱注册，免密码验证登录，免绑卡。免费额度约 400 美元/10 万次请求，用于给 AI Agent 做网页搜索。注册后在控制台 API Keys 页自建 key 再接入。",
+  "img": "https://app.keenable.ai/keenable-og.png",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "qiniu",
+  "title": "七牛 Conatus 每日 1 亿 Token",
+  "cat": "领 Token",
+  "desc": "七牛云 AI 免费模型活动，每日 1 亿 Token",
+  "url": "https://qiniu.com/ai/free-models/conatus-2026",
+  "deadline": "2026-12-31 23:59",
+  "note": "活动期有限，尽快领取；页面海外网络打不开，需国内网络访问",
+  "date": "2026-12-22",
+  "detail": "领取：七牛云 AI 免费模型活动，注册并实名后领取 Conatus 模型每日 1 亿 Token。活动到 2026-12-31 截止。注意页面需国内网络访问，海外打不开。"
+ },
+ {
+  "id": "aistudio-google",
+  "title": "Google AI Studio 免费 Gemini API",
+  "cat": "领 Token",
+  "desc": "Gemini API 免费层，免绑卡，按模型有每分钟 / 每日请求上限",
+  "url": "https://aistudio.google.com/apikey",
+  "deadline": "常驻免费档",
+  "note": "需 Google 账号与可用网络；免费层有速率限制，数据使用条款与付费版不同",
+  "date": "2026-12-23",
+  "detail": "领取：用 Google 账号登录 AI Studio，在 API Keys 页创建免费 key 即可，免绑卡。免费层按模型有每分钟和每日请求上限，适合个人开发测试。注意免费层数据使用条款与付费版不同，敏感数据慎发。",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "qoder",
+  "title": "Qoder 开源贡献者免费 1 个月 Ultra",
+  "cat": "会员限免",
+  "desc": "免费 1 个月 Ultra，20,000 Credits，价值约 $200",
+  "url": "https://qoder.com/zh/open-source-activity",
+  "deadline": "未注明",
+  "note": "贡献门槛高，5-7 个工作日审核",
+  "date": "2026-12-23",
+  "detail": "领取：在活动页用 GitHub 账号申请开源贡献者计划，审核通过后得 1 个月 Ultra 和 20000 Credits。门槛较高：账号年限和近 90 天贡献活跃度都有要求，审核约 5-7 个工作日。",
+  "img": "https://img.alicdn.com/imgextra/i2/O1CN01f0u7B1Cg44I2R3ig_!!6000000003874-0-tps-1200-630.jpg"
+ },
+ {
+  "id": "replit",
+  "title": "Replit Pro 免费 2 个月",
+  "cat": "会员限免",
+  "desc": "节日活动免费 2 个月 Pro",
+  "url": "https://replit.com/holiday-promo-2026",
+  "deadline": "2027-01-01 15:59",
+  "note": "注意取消节点，避免活动结束后自动续费",
+  "date": "2026-12-22",
+  "detail": "领取：节日活动页登录 Replit 账号领取 2 个月 Pro，截止 2027-01-01。注意活动结束后可能自动续费，领完记好取消节点，提前关掉续费。",
+  "img": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/cacb8e0e-cf1e-4f8f-bc91-d3d07dfd7f00/width=1200,quality=80,fit=scale-down,format=jpeg"
+ },
+ {
+  "id": "grok",
+  "title": "Grok Bot 首月免费",
+  "cat": "会员限免",
+  "desc": "首月免费活动（有地区限制）",
+  "url": "https://x.com/yedabinbinah/status/2135298051057291392",
+  "deadline": "本周，未注明具体日期",
+  "note": "资格以页面为准，信息源为社交平台帖，非官方活动页",
+  "date": "2026-12-22",
+  "detail": "领取：社交平台帖子称 Grok 首月免费，有地区限制，资格以官方页面为准。注意这不是官方活动页，点进去先看清价格再确认，别被原价订阅。"
+ },
+ {
+  "id": "goodnotes-app",
+  "title": "Goodnotes 极速版永久会员",
+  "cat": "会员限免",
+  "desc": "永久特别会员活动",
+  "url": "https://growth.goodnotes-app.cn/s/m",
+  "deadline": "未注明",
+  "note": "仅 +86 手机号验证码登录，资格以页面为准；页面海外网络打不开，需国内网络访问",
+  "date": "2026-12-22",
+  "detail": "领取：活动页用 +86 手机号验证码登录领取永久特别会员。注意仅支持国内手机号，资格以页面显示为准，海外网络可能打不开。"
+ },
+ {
+  "id": "epicgames",
+  "title": "Epic《Fortune Seller》免费领取",
+  "cat": "游戏限免",
+  "desc": "圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元",
+  "url": "https://store.epicgames.com/p/fortune-seller-218103",
+  "deadline": "2026-12-25 00:00",
+  "note": "仅 24 小时，领取后永久入库",
+  "date": "2026-12-24",
+  "detail": "领取：登录 Epic 打开游戏页点获取、0 元下单。圣诞神秘游戏每天一款、只开 24 小时，下一款 12 月 25 日 00:00 揭晓。",
+  "tags": [
+   "需绑卡"
+  ]
+ },
+ {
+  "id": "gog",
+  "title": "GOG《环形帝国》限时免费",
+  "cat": "游戏限免",
+  "desc": "冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free",
+  "url": "https://www.gog.com/en/games?priceRange=0,0&discounted=true",
+  "deadline": "2026-12-21",
+  "note": "赠送已结束",
+  "date": "2026-12-23",
+  "detail": "GOG 冬季特卖期间限时赠送，领取期已结束。GOG 赠送通常 48-72 小时，下次看到要抓紧。",
+  "img": "https://images.gog-statics.com/61cf07f35f7ea15d6cf6fc33bd4d8ef6bd625a2ec5f8cd47d9e1c633310d9a07.jpg"
+ },
+ {
+  "id": "lightning",
+  "title": "Lightning AI 免费 Studio",
+  "cat": "云算力",
+  "desc": "免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡",
+  "url": "https://platform.lightning.ai/sign-in",
+  "deadline": "未注明",
+  "note": "每 4 小时需重启，闲置会休眠；手机号验证可能误判",
+  "date": "2026-12-22",
+  "detail": "领取：注册 Lightning AI 后创建免费 CPU Studio，约 4 核 15G 内存、50G 持久存储，免绑卡。注意每 4 小时需重启，闲置会休眠；手机号验证可能误判真实号码。",
+  "img": "https://assets.lightning.ai/app-2/social-preview-2026.png",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "instabox",
+  "title": "InstaBox 免费云电脑 4 核 8G",
+  "cat": "云算力",
+  "desc": "免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH",
+  "url": "https://instabox.sh/docs/account/pricing",
+  "deadline": "常驻免费档",
+  "note": "非真 VPS：闲置暂停、无独立入站 IPv4",
+  "date": "2026-12-23",
+  "detail": "领取：用 Google 或 GitHub 登录开通免费档，1 台 4 核 8G 机器、20G 存储、每月 100G 流量，支持 SSH 和 Docker。注意它不是真 VPS：闲置会暂停、无独立入站 IPv4，适合临时跑任务。",
+  "img": "https://instabox.sh/og-image.png"
+ },
+ {
+  "id": "neoheberg",
+  "title": "NeoHeberg 免费 VPS",
+  "cat": "云算力",
+  "desc": "法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量",
+  "url": "https://neoheberg.fr/fr/prices",
+  "deadline": "未注明，库存常满",
+  "note": "纯 IPv6 容器，需手动续期；法语站点",
+  "date": "2026-12-22",
+  "detail": "领取：法国公益组织提供的免费 VPS，512MB 内存、5G 硬盘、每月 250G 流量。纯 IPv6 容器，需手动续期，库存经常满。法语站点，申请需耐心等库存。",
+  "img": "https://neoheberg.fr/img/social-banner.png"
+ },
+ {
+  "id": "oracle",
+  "title": "Oracle Cloud 永久免费 ARM 2 核 12G",
+  "cat": "云算力",
+  "desc": "Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机",
+  "url": "https://www.oracle.com/cloud/free/",
+  "deadline": "常驻免费档",
+  "note": "注册需信用卡验证（不扣费）；热门区域常无库存，闲置实例可能被回收",
+  "date": "2026-12-23",
+  "detail": "领取：注册 Oracle Cloud 后在 Always Free 里开 ARM 实例，合计 2 核 12G（2026 年 6 月从 4 核 24G 砍半）、200G 块存储，另有 2 台 AMD 微型机。注册需实体信用卡验证，虚拟卡不收。热门区域常无库存，闲置 7 天低利用率可能被回收。 Ampere A1 免费额度每月 1500 OCPU 小时、9000 GB 小时，约合 2 核 12GB；闲置 7 天且 CPU/网络/内存利用率都低于 20% 可能被回收。",
+  "img": "https://www.oracle.com/a/ocom/img/social-og-oci-logo-1200x628.jpg",
+  "tags": [
+   "需绑卡"
+  ]
+ },
+ {
+  "id": "yunamo",
+  "title": "Yunamo 终身免费域名",
+  "cat": "域名",
+  "desc": "免费领取终身子域名，可托管到 Cloudflare",
+  "url": "https://yunamo.com/domains",
+  "deadline": "每月 16 日优惠码日",
+  "note": "免绑卡，需在开放日抢码",
+  "date": "2026-12-22",
+  "detail": "领取：每月 16 日优惠码日抢码，免费领取终身子域名，可托管到 Cloudflare 管理解析。免绑卡。注意这是二级子域名，长期可用性取决于主域名持有方。",
+  "img": "https://yunamo.com/og-image-1200x630.png",
+  "tags": [
+   "免绑卡"
+  ]
+ },
+ {
+  "id": "northwest",
+  "title": "Northwest 免费域名 + 免费电话线",
+  "cat": "域名",
+  "desc": "免费注册 .com 域名一年，续费免费，另送免费电话线路",
+  "url": "https://accounts.northwestregisteredagent.com",
+  "deadline": "未注明",
+  "note": "需绑卡验证但不扣费；域名要留在其处续费才免费",
+  "date": "2026-12-22",
+  "detail": "领取：注册 Northwest 账号可免费注册一个 .com 域名一年，只要域名留在其处续费就一直免费，另送免费电话线路。需绑卡验证但不扣费。注意不要把域名转出，转出后不再免费。",
+  "tags": [
+   "需绑卡"
+  ]
+ },
+ {
+  "id": "eu",
+  "title": "EU.org 免费二级域名",
+  "cat": "域名",
+  "desc": "免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare",
+  "url": "https://nic.eu.org/",
+  "deadline": "未注明",
+  "note": "人工审核，排队可能数周；申请前需已有可用 DNS 解析",
+  "date": "2026-12-23",
+  "detail": "领取：在 EU.org 申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare。人工审核，排队可能数周；申请前需先准备好可用的 DNS 解析。"
+ },
+ {
+  "id": "10099",
+  "title": "中国广电每月 50GB 流量",
+  "cat": "话费流量",
+  "desc": "中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准）",
+  "url": "https://www.10099.com.cn/",
+  "deadline": "2026-12-31",
+  "note": "官网海外网络打不开，需国内网络或中国广电 APP / 10099 客服核实资格",
+  "date": "2026-12-22",
+  "detail": "领取：中国广电 5G 用户每月可领 50GB 通用流量，活动到 2026-12-31。资格和领取方式以中国广电 APP 或 10099 客服为准，官网需国内网络访问。"
+ },
+ {
+  "id": "atlantic-cape-edu",
+  "title": "Atlantic Cape 社区大学 .edu 邮箱",
+  "cat": "我是学生",
+  "desc": "新泽西州社区大学开放录取免申请费，1–2 天拿真实 student.atlanticcape.edu 邮箱、学生 ID 和录取信",
+  "url": "https://atlantic.elluciancrmrecruit.com/Apply",
+  "deadline": "常驻免费档",
+  "note": "申请时选 Foreign Student (not F1) 避开押金，不选课即 0 元；可用于 SheerID 验证",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "开放录取免申请费。注册申请时选择 Foreign Student (not F1) 可避开国际生押金，录取后不选课即 0 元成本。通常 1 到 2 天下发真实 student.atlanticcape.edu 邮箱、学生 ID 和录取信，可用于冲击 SheerID 等学生身份认证。"
+ },
+ {
+  "id": "otero-edu",
+  "title": "Otero College 免费 .edu 邮箱",
+  "cat": "我是学生",
+  "desc": "科罗拉多州社区大学同款 Ellucian 招生系统，免申请费、不选课 0 元拿真实 .edu 邮箱与学籍",
+  "url": "https://ojc.elluciancrmrecruit.com/Apply",
+  "deadline": "常驻免费档",
+  "note": "不选课不花钱，适合作为真实 .edu 邮箱与学籍的备用通道",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "科罗拉多州 Otero College，使用与 Atlantic Cape 同款 Ellucian 招生系统，免申请费，流程一致，录取后不选课不产生费用，可作为真实 .edu 邮箱与学生身份的备用申请通道。"
+ },
+ {
+  "id": "northampton-edu",
+  "title": "Northampton 社区大学极速 .edu",
+  "cat": "我是学生",
+  "desc": "宾夕法尼亚州社区大学，挂美国节点用 Gmail 首次入学申请，2–3 小时极速下发学生 ID 和真实 .edu 邮箱",
+  "url": "https://www.northampton.edu/",
+  "deadline": "常驻免费档",
+  "note": "需挂美国节点并使用 Gmail 申请，审核放号极快（约 2–3 小时）",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "宾夕法尼亚州 Northampton 社区大学。挂美国节点，用 Gmail 账号提交首次入学申请，提交后约 2 到 3 小时即可极速下发学生 ID、用户名和真实 .edu 邮箱。"
+ },
+ {
+  "id": "maricopa-edu",
+  "title": "Maricopa 社区大学 @maricopa.edu",
+  "cat": "我是学生",
+  "desc": "亚利桑那州社区大学，自带完整 Google 教育版套件的 @maricopa.edu 邮箱，适合重度谷歌生态",
+  "url": "https://www.maricopa.edu/become-student",
+  "deadline": "常驻免费档",
+  "note": "需美国节点激活并绑定 Duo 双重验证",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "亚利桑那州 Maricopa 社区大学，申请通过后获得 @maricopa.edu 邮箱，自带完整 Google 教育版套件。激活过程需使用美国节点，并按要求绑定 Duo 双重验证，适合重度谷歌生态用户。"
+ },
+ {
+  "id": "duckmail-edu",
+  "title": "DuckMail 临时教育邮局 (.edu.kg)",
+  "cat": "我是学生",
+  "desc": "免注册秒开 .edu.kg 临时邮箱，自带免费无鉴权 API 可直接接入自动化批量收验证码",
+  "url": "https://duckmail.sbs/",
+  "deadline": "常驻免费档",
+  "note": "仅适合过普通 .edu 后缀校验，无法通过 SheerID 等严格学籍审核；临时邮箱勿存重要账号",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "打开即用，免注册秒开 .edu.kg 教育后缀临时邮箱，并提供免费无鉴权 API，可直接喂给 Muse 等自动化工具批量接验证码，适合通过普通教育后缀校验的场景。"
+ },
+ {
+  "id": "1tempmail-edu",
+  "title": "1TempMail EDU 临时教育邮箱",
+  "cat": "我是学生",
+  "desc": "免注册一键生成 .edu.kg 临时邮箱，7 天有效期并自动刷新收件箱，零门槛过常规教育试用",
+  "url": "https://1tempmail.com/edu-mail/",
+  "deadline": "常驻免费档",
+  "note": "有效期 7 天，适合 Notion 或常规试用注册，不适合长期绑定重要服务",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "免注册一键生成 .edu.kg 临时教育邮箱，支持 7 天有效期与自动刷新收件箱，零门槛应对 Notion 或其他常规软件的免费试用注册。"
+ },
+ {
+  "id": "edutempmail-gr",
+  "title": "EduTempMail 中文临时教育邮箱",
+  "cat": "我是学生",
+  "desc": "打开即用的 .edu.gr 临时教育收件箱，纯中文界面操作零门槛，适合短时接收验证码",
+  "url": "https://tempmail.edu.gr/zh/",
+  "deadline": "常驻免费档",
+  "note": "纯短时临时收件箱，仅限接验证码，勿绑定重要或需长期找回的账号",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "打开即用的 .edu.gr 教育后缀临时收件箱，提供纯中文界面，操作无门槛，适合短时快速接收教育类注册验证码。"
+ },
+ {
+  "id": "eu-org-edu",
+  "title": "EU.org 免费教育三级域 (edu.eu.org)",
+  "cat": "我是学生",
+  "desc": "免费申请专属 edu.eu.org 域名，过审后接入 Cloudflare 邮箱路由即可无限自建 @xxx.edu.eu.org 别名邮局",
+  "url": "https://nic.eu.org/",
+  "deadline": "未注明",
+  "note": "人工审核排队可能数周；需提前准备可用 DNS 解析，部分平台对 .edu.eu.org 识别度不如美国 .edu",
+  "date": "2026-12-23",
+  "added": "2026-12-23",
+  "detail": "在 nic.eu.org 可免费申请 edu.eu.org 下的三级域名。审核通过后托管到 Cloudflare 并开启 Email Routing（邮件路由），即可无限自建专属的 @xxx.edu.eu.org 别名邮局转发到个人主邮箱。"
+ }
+]

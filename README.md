@@ -1,2 +1,85 @@
-# ai-deals
-AI 羊毛站 sitohsu.com 活动数据：免费 Token、会员限免、游戏限免、云算力、域名、话费流量，每日更新。
+# AI 羊毛站 · sitohsu.com
+
+每日更新的免费活动汇总：免费 Token、会员限免、游戏限免、云算力、免费域名、话费流量。
+
+**👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
+
+共 49 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+
+
+## 领 Token
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| 商汤 SenseNova Token Plan 公测免费 | 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型 | 公测期 | [去领取](https://www.sensenova.cn/en/token-plan) |
+| Deepgram 新账号送 200 美元额度 | 语音 API 新账号送 200 美元免费额度，免绑卡不过期 | 长期 | [去领取](https://deepgram.com/pricing) |
+| dl.new 每周 1000 万 DeepSeek Token | GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡 | 常驻免费档 | [去领取](https://dl.new/free) |
+| MegaSeek 每日 1 亿 Token | 每天 1 亿免费 tokens，免绑卡，OpenAI 兼容，仅 deepseek-v4.1-flash，UTC 0 点重置 | 常驻免费档 | [去领取](https://megaseek.dev/pricing) |
+| Vaaya 免费 API 每日 20 万 Token | GitHub 登录领取，每日 200,000 tokens，30 次/分钟，OpenAI 兼容 | 常驻免费档 | [去领取](https://vaaya.ai/free-llm-api) |
+| Keenable 免费搜索 API 额度 | 给 AI Agent 用的网页搜索 API，免费额度 $400 / 10 万次请求，免绑卡 | 常驻免费档 | [去领取](https://app.keenable.ai) |
+| 七牛 Conatus 每日 1 亿 Token | 七牛云 AI 免费模型活动，每日 1 亿 Token | 2026-12-31 23:59 | [去领取](https://qiniu.com/ai/free-models/conatus-2026) |
+| Google AI Studio 免费 Gemini API | Gemini API 免费层，免绑卡，按模型有每分钟 / 每日请求上限 | 常驻免费档 | [去领取](https://aistudio.google.com/apikey) |
+
+## 会员限免
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| Datadog 学生版免费两年（GitHub 学生包） | 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡 | 长期 | [去领取](https://studentpack.datadoghq.com) |
+| 1Password 学生免费（GitHub 学生包） | 密码管理器含 Developer Tools，GitHub 学生包成员免费领 | 长期 | [去领取](https://education.github.com/pack) |
+| Figma 教育版免费 Professional 档 | 学生验证教育身份免费 Pro 档，含 Figma Make AI 工具 | 长期 | [去领取](https://www.figma.com/education/) |
+| JetBrains 学生包免费 10 款 IDE 完整版 | IntelliJ IDEA、PyCharm 等完整版，在读免费，免绑卡 | 长期 | [去领取](https://www.jetbrains.com/academy/student-pack/) |
+| Notion 个人教育版学生免费 | 高校学生凭学校邮箱免费升级 Notion Education Plan | 长期 | [去领取](https://www.notion.com/en-gb/help/notion-for-education) |
+| Gear 浏览器 Pro 一年免费 | iOS 极客浏览器七周年送 1000 枚一年 Pro 兑换码，支持扩展和油猴脚本 | 2027-01-01 | [去领取](https://apps.apple.com/app/id1458962238) |
+| 开源维护者免费 6 个月 ChatGPT Pro | OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro | 未注明 | [去领取](https://developers.openai.com/community/codex-for-oss) |
+| X Premium 蓝V 14 天免费试用 | 月付 Premium 档 14 天免费试用，含蓝V认证权益 | 未注明 | [去领取](https://x.com/i/premium_sign_up) |
+| Qoder 开源贡献者免费 1 个月 Ultra | 免费 1 个月 Ultra，20,000 Credits，价值约 $200 | 未注明 | [去领取](https://qoder.com/zh/open-source-activity) |
+| Replit Pro 免费 2 个月 | 节日活动免费 2 个月 Pro | 2027-01-01 15:59 | [去领取](https://replit.com/holiday-promo-2026) |
+| Grok Bot 首月免费 | 首月免费活动（有地区限制） | 本周，未注明具体日期 | [去领取](https://x.com/yedabinbinah/status/2135298051057291392) |
+| Goodnotes 极速版永久会员 | 永久特别会员活动 | 未注明 | [去领取](https://growth.goodnotes-app.cn/s/m) |
+
+## 游戏限免
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| 《降世神通：传奇》塔加 DLC 免费 | 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留 | 2026-12-27 | [去领取](https://store.steampowered.com) |
+| Steam 两款独立游戏限时免费 | 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元 | 2026-12-24 | [去领取](https://store.steampowered.com) |
+| Steam《掠食 Prey》免费 Key | 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得 | 2026-12-24 01:00 开始，领完为止 | [去领取](https://gaming.lenovo.com) |
+| Epic《Fortune Seller》免费领取 | 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元 | 2026-12-25 00:00 | [去领取](https://store.epicgames.com/p/fortune-seller-218103) |
+| GOG《环形帝国》限时免费 | 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free | 2026-12-21 | [去领取](https://www.gog.com/en/games?priceRange=0,0&discounted=true) |
+
+## 云算力
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| Heroku 学生每月 13 美元额度 × 24 个月 | GitHub 学生包成员领平台额度，可开不休眠 Basic 应用 | 长期 | [去领取](https://www.heroku.com/github-students/) |
+| AWS Free Plan 最高 200 美元额度 | 注册送 100 美元，做任务再得最高 100 美元，6 个月有效 | 长期 | [去领取](https://aws.amazon.com/free) |
+| Google Cloud 永久免费 e2-micro | Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区 | 长期 | [去领取](https://cloud.google.com/free) |
+| 腾讯云 OpenClaw 服务器免费一个月 | 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月 | 未注明，每日限量 | [去领取](https://cloud.tencent.com/act/pro/datamigration) |
+| Azure 学生档 100 美元额度免绑卡 | 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月 | 常驻免费档 | [去领取](https://azure.microsoft.com/en-us/free/students) |
+| Lightning AI 免费 Studio | 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡 | 未注明 | [去领取](https://platform.lightning.ai/sign-in) |
+| InstaBox 免费云电脑 4 核 8G | 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH | 常驻免费档 | [去领取](https://instabox.sh/docs/account/pricing) |
+| NeoHeberg 免费 VPS | 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量 | 未注明，库存常满 | [去领取](https://neoheberg.fr/fr/prices) |
+| Oracle Cloud 永久免费 ARM 2 核 12G | Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机 | 常驻免费档 | [去领取](https://www.oracle.com/cloud/free/) |
+
+## 域名
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| GoDaddy 学生免费 .com 域名两年 | 参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡 | 长期 | [去领取](https://www.godaddy.com/en/godaddy-for-good/empower) |
+| GitHub 学生包免费域名一年 | 学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益 | 常驻免费档 | [去领取](https://education.github.com/pack) |
+| Yunamo 终身免费域名 | 免费领取终身子域名，可托管到 Cloudflare | 每月 16 日优惠码日 | [去领取](https://yunamo.com/domains) |
+| Northwest 免费域名 + 免费电话线 | 免费注册 .com 域名一年，续费免费，另送免费电话线路 | 未注明 | [去领取](https://accounts.northwestregisteredagent.com) |
+| EU.org 免费二级域名 | 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare | 未注明 | [去领取](https://nic.eu.org/) |
+
+## 话费流量
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| 年底过期积分短信兑话费（移动/联通/电信） | 三家运营商积分年底过期，短信指令直接兑话费 | 2026-12-31 | [去领取](https://linux.do/t/topic/3405684) |
+| 中国广电每月 50GB 流量 | 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准） | 2026-12-31 | [去领取](https://www.10099.com.cn/) |
+
+## 贡献
+发现新的羊毛活动？欢迎提 Issue 或 PR 修改 `data.json`，合并后会同步到 sitohsu.com。
+
+
+活动信息来自公开渠道，领取条件以官方页面为准，限时活动请注意截止时间。
