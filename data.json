@@ -1,5 +1,115 @@
 [
  {
+  "id": "claude-holiday-double",
+  "title": "Claude 圣诞双倍额度 + 手动重置一次",
+  "cat": "会员限免",
+  "desc": "5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置",
+  "url": "https://claude.ai/settings/usage",
+  "note": "需 Claude 付费账号，重置截止 12 月 25 日 15:59",
+  "detail": "限制：需 Claude 付费账号。双倍额度（消耗减半）到 2027 年 1 月 4 日 08:00，Claude Code 同样适用；12 月 22 日凌晨 2 点前已订阅的老用户可在 Settings 到 Usage 手动重置一次 5 小时和周用量，最晚 12 月 25 日 15:59 用掉。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "2027-01-04 08:00"
+ },
+ {
+  "id": "claude-duet-500",
+  "title": "Claude Duet 每周 500 美元额度",
+  "cat": "会员限免",
+  "desc": "符合条件的付费账户每周 00 Duet 额度，支持 Opus 5.6",
+  "url": "https://claude.ai/duet",
+  "note": "需 Claude 付费账号，部分账户每 24 小时限用 5",
+  "detail": "限制：需符合条件的 Claude 付费账号，额度仅限 Duet 使用。打开 Duet 后在 Settings 到 Usage 查每周 500 美元是否到账。部分账户每 24 小时限用 75 美元，别攒到最后一天。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "未注明"
+ },
+ {
+  "id": "claude-pro-7day-invite",
+  "title": "Claude Pro 免费体验 7 天（邀请）",
+  "cat": "会员限免",
+  "desc": "Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领",
+  "url": "https://support.claude.com/en/articles/19096155",
+  "note": "需邀请名额，试用结束自动续费",
+  "detail": "限制：需要 Max/Ultra 朋友的 Guest Pass 邀请，且你从未订阅过 Claude。邀请方需网页订阅满 31 天，部分地区除外。试用 7 天，结束自动续费，记得提前取消。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "未注明"
+ },
+ {
+  "id": "kiro-10000-credits",
+  "title": "Kiro 首次升 Pro 送 10,000 积分",
+  "cat": "会员限免",
+  "desc": "Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期",
+  "url": "https://kiro.dev/pricing/",
+  "note": "大陆/香港/新加坡不参与，需绑卡，1 月起 0/月",
+  "detail": "限制：中国大陆、香港、新加坡等地区不参与。符合条件的个人 Free 账号绑信用卡首次升级 Pro，当月剩余时间免费，10,000 积分 3 个工作日内到账、2027 年 2 月 1 日 08:00 过期。2027 年 1 月 1 日 08:00 前参与，1 月起每月 20 美元，不续记得提前取消自动续费。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "2027-01-01 08:00"
+ },
+ {
+  "id": "neuralwatt-tokens",
+  "title": "Neuralwatt 每日约 8100 万 DeepSeek Token",
+  "cat": "领 Token",
+  "desc": "零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token",
+  "url": "https://portal.neuralwatt.com/pricing",
+  "note": "需绑卡，超额收费，2027 年 3 月底结束",
+  "detail": "限制：需绑卡，超额按量收费。选零月费 Pay as you go，工作日赠 100Wh、周末 150Wh，支持 DeepSeek V4.1 Flash 和 GLM-5.3 Flash，北京时间早 8 点刷新，活动到 2027 年 3 月底。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "2027-03-31"
+ },
+ {
+  "id": "chatgpt-skydive",
+  "title": "ChatGPT Skydive 每周免费 60 分钟",
+  "cat": "会员限免",
+  "desc": "Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度",
+  "url": "https://help.openai.com/en/articles/20001753",
+  "note": "需 Plus 或 Business，Plus 暂不含欧洲经济区/英国/瑞士",
+  "detail": "限制：需 ChatGPT Plus 或 Business 标准席位，Plus 暂不含欧洲经济区、英国和瑞士。桌面端打开 Skydive，默认速度每周免费 60 分钟，不扣 Codex 额度，2027 年 1 月 3 日 02:00 截止。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "2027-01-03 02:00"
+ },
+ {
+  "id": "maxlayer-100",
+  "title": "Maxlayer 新用户送 100 美元云额度免绑卡",
+  "cat": "云算力",
+  "desc": "邮箱验证到账 00，30 天有效，可部署应用和数据库",
+  "url": "https://maxlayer.cloud/campaign/try-max",
+  "note": "新用户免绑卡，额度不能付模型调用",
+  "detail": "领取：打开活动页用邮箱注册，点确认邮件里的链接后 00 到账。免绑卡，额度 30 天有效、过期收回，可部署应用和托管数据库，按小时计费。注意额度不能用于模型调用。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "未注明，领后30天"
+ },
+ {
+  "id": "gcp-conversational-1600",
+  "title": "Google Cloud 对话智能体送 1600 美元赠金",
+  "cat": "云算力",
+  "desc": "新用户首次使用自动激活，Flows 00 + Playbooks 000，一年有效",
+  "url": "https://cloud.google.com/products/conversational-agents/pricing",
+  "note": "只能用在 Conversational Agents 产品，不是通用云额度",
+  "detail": "领取：新用户首次使用 Conversational Agents 时自动激活赠金，Flows 600 美元、Playbooks 1000 美元，12 个月过期。注意只能抵扣该对话智能体产品的用量，不能当通用 Google Cloud 额度用。",
+  "date": "2026-12-24",
+  "tags": [],
+  "deadline": "长期"
+ },
+ {
   "id": "devin-chatgpt",
   "title": "Devin 连 ChatGPT 送 200 美元额度 30 天",
   "cat": "会员限免",
@@ -63,7 +173,8 @@
   "date": "2026-12-24",
   "tags": [
    "我是学生"
-  ]
+  ],
+  "icon": "www-1password-com"
  },
  {
   "id": "heroku-student",
@@ -197,7 +308,8 @@
   "note": "限 1000 枚先到先得，到期不自动续费",
   "detail": "领取：先在 App Store 下载 Gear 浏览器，再打开兑换链接用优惠码 V2EX26 开通一年 Pro。高级版可用开发者工具、智能翻译等功能。新老用户都能用，到期不自动续期。",
   "date": "2026-12-23",
-  "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/7d/9e/ff7d9ea2-a3c2-be4a-c01f-0dd20f6285eb/Placeholder.mill/1200x630wa.jpg"
+  "img": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ff/7d/9e/ff7d9ea2-a3c2-be4a-c01f-0dd20f6285eb/Placeholder.mill/1200x630wa.jpg",
+  "icon": "gear4-app"
  },
  {
   "id": "codex-oss",

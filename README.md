@@ -4,13 +4,14 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 50 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 58 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Neuralwatt 每日约 8100 万 DeepSeek Token | 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token | 2027-03-31 | [去领取](https://portal.neuralwatt.com/pricing) |
 | 商汤 SenseNova Token Plan 公测免费 | 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型 | 公测期 | [去领取](https://www.sensenova.cn/en/token-plan) |
 | Deepgram 新账号送 200 美元额度 | 语音 API 新账号送 200 美元免费额度，免绑卡不过期 | 长期 | [去领取](https://deepgram.com/pricing) |
 | dl.new 每周 1000 万 DeepSeek Token | GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡 | 常驻免费档 | [去领取](https://dl.new/free) |
@@ -24,6 +25,11 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Claude 圣诞双倍额度 + 手动重置一次 | 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置 | 2027-01-04 08:00 | [去领取](https://claude.ai/settings/usage) |
+| Claude Duet 每周 500 美元额度 | 符合条件的付费账户每周 00 Duet 额度，支持 Opus 5.6 | 未注明 | [去领取](https://claude.ai/duet) |
+| Claude Pro 免费体验 7 天（邀请） | Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领 | 未注明 | [去领取](https://support.claude.com/en/articles/19096155) |
+| Kiro 首次升 Pro 送 10,000 积分 | Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期 | 2027-01-01 08:00 | [去领取](https://kiro.dev/pricing/) |
+| ChatGPT Skydive 每周免费 60 分钟 | Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度 | 2027-01-03 02:00 | [去领取](https://help.openai.com/en/articles/20001753) |
 | Devin 连 ChatGPT 送 200 美元额度 30 天 | ChatGPT 付费套餐连 Devin 免绑卡领 00 云端额度，含 Bots | 2027-01-03 | [去领取](https://app.devin.ai/chatgpt) |
 | Datadog 学生版免费两年（GitHub 学生包） | 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡 | 长期 | [去领取](https://studentpack.datadoghq.com) |
 | 1Password 学生免费（GitHub 学生包） | 密码管理器含 Developer Tools，GitHub 学生包成员免费领 | 长期 | [去领取](https://education.github.com/pack) |
@@ -52,6 +58,8 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Maxlayer 新用户送 100 美元云额度免绑卡 | 邮箱验证到账 00，30 天有效，可部署应用和数据库 | 未注明，领后30天 | [去领取](https://maxlayer.cloud/campaign/try-max) |
+| Google Cloud 对话智能体送 1600 美元赠金 | 新用户首次使用自动激活，Flows 00 + Playbooks 000，一年有效 | 长期 | [去领取](https://cloud.google.com/products/conversational-agents/pricing) |
 | Heroku 学生每月 13 美元额度 × 24 个月 | GitHub 学生包成员领平台额度，可开不休眠 Basic 应用 | 长期 | [去领取](https://www.heroku.com/github-students/) |
 | AWS Free Plan 最高 200 美元额度 | 注册送 100 美元，做任务再得最高 100 美元，6 个月有效 | 长期 | [去领取](https://aws.amazon.com/free) |
 | Google Cloud 永久免费 e2-micro | Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区 | 长期 | [去领取](https://cloud.google.com/free) |
