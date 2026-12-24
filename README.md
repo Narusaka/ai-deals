@@ -4,7 +4,7 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 49 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 50 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
@@ -24,6 +24,7 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Devin 连 ChatGPT 送 200 美元额度 30 天 | ChatGPT 付费套餐连 Devin 免绑卡领 00 云端额度，含 Bots | 2027-01-03 | [去领取](https://app.devin.ai/chatgpt) |
 | Datadog 学生版免费两年（GitHub 学生包） | 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡 | 长期 | [去领取](https://studentpack.datadoghq.com) |
 | 1Password 学生免费（GitHub 学生包） | 密码管理器含 Developer Tools，GitHub 学生包成员免费领 | 长期 | [去领取](https://education.github.com/pack) |
 | Figma 教育版免费 Professional 档 | 学生验证教育身份免费 Pro 档，含 Figma Make AI 工具 | 长期 | [去领取](https://www.figma.com/education/) |

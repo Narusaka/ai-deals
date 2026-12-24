@@ -1,5 +1,19 @@
 [
  {
+  "id": "devin-chatgpt",
+  "title": "Devin 连 ChatGPT 送 200 美元额度 30 天",
+  "cat": "会员限免",
+  "desc": "ChatGPT 付费套餐连 Devin 免绑卡领 00 云端额度，含 Bots",
+  "url": "https://app.devin.ai/chatgpt",
+  "note": "需 ChatGPT Go/Plus/Pro 或管理员开通的 Business，免费版不行",
+  "detail": "领取：打开活动页用 ChatGPT 账号登录授权，绑 GitHub，选 Free with ChatGPT。免绑卡、不用订阅 Devin，1 月 3 日前兑换，兑换起 30 天有效。注意：00 是 Devin 云端运行额度，模型调用走你自己 ChatGPT 套餐额度，不是免费送 Max 会员。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2027-01-03"
+ },
+ {
   "id": "sensenova-token-plan",
   "title": "商汤 SenseNova Token Plan 公测免费",
   "cat": "领 Token",
