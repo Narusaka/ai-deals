@@ -4,7 +4,7 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 59 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 60 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
@@ -12,7 +12,12 @@
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
 | Inferaft 免费档每天 500 万 DeepSeek tokens | 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens | 2027-03-30 | [去领取](https://inferaft.com/pricing) |
+| Claude 圣诞双倍额度 + 手动重置一次 | 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置 | 2027-01-04 08:00 | [去领取](https://claude.ai/settings/usage) |
+| Claude Duet 每周 500 美元额度 | 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6 | 未注明 | [去领取](https://claude.ai/duet) |
+| Kiro 首次升 Pro 送 10,000 积分 | Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期 | 2027-01-01 08:00 | [去领取](https://kiro.dev/pricing/) |
 | Neuralwatt 每日约 8100 万 DeepSeek Token | 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token | 2027-03-31 | [去领取](https://portal.neuralwatt.com/pricing) |
+| ChatGPT Skydive 每周免费 60 分钟 | Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度 | 2027-01-03 02:00 | [去领取](https://help.openai.com/en/articles/20001753) |
+| Devin 连 ChatGPT 送 200 美元额度 30 天 | ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots | 2027-01-03 | [去领取](https://app.devin.ai/chatgpt) |
 | 商汤 SenseNova Token Plan 公测免费 | 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型 | 公测期 | [去领取](https://www.sensenova.cn/en/token-plan) |
 | Deepgram 新账号送 200 美元额度 | 语音 API 新账号送 200 美元免费额度，免绑卡不过期 | 长期 | [去领取](https://deepgram.com/pricing) |
 | dl.new 每周 1000 万 DeepSeek Token | GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡 | 常驻免费档 | [去领取](https://dl.new/free) |
@@ -26,12 +31,8 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
-| Claude 圣诞双倍额度 + 手动重置一次 | 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置 | 2027-01-04 08:00 | [去领取](https://claude.ai/settings/usage) |
-| Claude Duet 每周 500 美元额度 | 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6 | 未注明 | [去领取](https://claude.ai/duet) |
+| GitHub 学生免费 Copilot Pro | 验证学生身份免费使用 Copilot，激活可能等几天 | 长期 | [去领取](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) |
 | Claude Pro 免费体验 7 天（邀请） | Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领 | 未注明 | [去领取](https://support.claude.com/en/articles/19096155) |
-| Kiro 首次升 Pro 送 10,000 积分 | Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期 | 2027-01-01 08:00 | [去领取](https://kiro.dev/pricing/) |
-| ChatGPT Skydive 每周免费 60 分钟 | Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度 | 2027-01-03 02:00 | [去领取](https://help.openai.com/en/articles/20001753) |
-| Devin 连 ChatGPT 送 200 美元额度 30 天 | ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots | 2027-01-03 | [去领取](https://app.devin.ai/chatgpt) |
 | Datadog 学生版免费两年（GitHub 学生包） | 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡 | 长期 | [去领取](https://studentpack.datadoghq.com) |
 | 1Password 学生免费（GitHub 学生包） | 密码管理器含 Developer Tools，GitHub 学生包成员免费领 | 长期 | [去领取](https://education.github.com/pack) |
 | Figma 教育版免费 Professional 档 | 学生验证教育身份免费 Pro 档，含 Figma Make AI 工具 | 长期 | [去领取](https://www.figma.com/education/) |

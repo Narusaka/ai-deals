@@ -1,5 +1,25 @@
 [
  {
+  "id": "copilot-student",
+  "title": "GitHub 学生免费 Copilot Pro",
+  "cat": "会员限免",
+  "desc": "验证学生身份免费使用 Copilot，激活可能等几天",
+  "url": "https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students",
+  "note": "只看到付费选项先别付款，等学生权益生效",
+  "detail": "限制：需先通过 GitHub 学生验证（Student Developer Pack）。验证通过后免费使用 Copilot 功能，激活可能要等几天才生效；只看到付费选项时先别付款。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生",
+   "免绑卡"
+  ],
+  "deadline": "长期",
+  "icon": "github-com",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ]
+ },
+ {
   "id": "inferaft-free",
   "title": "Inferaft 免费档每天 500 万 DeepSeek tokens",
   "cat": "领 Token",
@@ -16,7 +36,7 @@
  {
   "id": "claude-holiday-double",
   "title": "Claude 圣诞双倍额度 + 手动重置一次",
-  "cat": "会员限免",
+  "cat": "领 Token",
   "desc": "5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置",
   "url": "https://claude.ai/settings/usage",
   "note": "需 Claude 付费账号，重置截止 12 月 25 日 15:59",
@@ -25,12 +45,16 @@
   "tags": [
    "需绑卡"
   ],
-  "deadline": "2027-01-04 08:00"
+  "deadline": "2027-01-04 08:00",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ]
  },
  {
   "id": "claude-duet-500",
   "title": "Claude Duet 每周 500 美元额度",
-  "cat": "会员限免",
+  "cat": "领 Token",
   "desc": "符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6",
   "url": "https://claude.ai/duet",
   "note": "需 Claude 付费账号，部分账户每 24 小时限用 5",
@@ -39,7 +63,11 @@
   "tags": [
    "需绑卡"
   ],
-  "deadline": "未注明"
+  "deadline": "未注明",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ]
  },
  {
   "id": "claude-pro-7day-invite",
@@ -58,7 +86,7 @@
  {
   "id": "kiro-10000-credits",
   "title": "Kiro 首次升 Pro 送 10,000 积分",
-  "cat": "会员限免",
+  "cat": "领 Token",
   "desc": "Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期",
   "url": "https://kiro.dev/pricing/",
   "note": "大陆/香港/新加坡不参与，需绑卡，1 月起 0/月",
@@ -67,7 +95,11 @@
   "tags": [
    "需绑卡"
   ],
-  "deadline": "2027-01-01 08:00"
+  "deadline": "2027-01-01 08:00",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ]
  },
  {
   "id": "neuralwatt-tokens",
@@ -86,7 +118,7 @@
  {
   "id": "chatgpt-skydive",
   "title": "ChatGPT Skydive 每周免费 60 分钟",
-  "cat": "会员限免",
+  "cat": "领 Token",
   "desc": "Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度",
   "url": "https://help.openai.com/en/articles/20001753",
   "note": "需 Plus 或 Business，Plus 暂不含欧洲经济区/英国/瑞士",
@@ -95,7 +127,11 @@
   "tags": [
    "需绑卡"
   ],
-  "deadline": "2027-01-03 02:00"
+  "deadline": "2027-01-03 02:00",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ]
  },
  {
   "id": "maxlayer-100",
@@ -126,7 +162,7 @@
  {
   "id": "devin-chatgpt",
   "title": "Devin 连 ChatGPT 送 200 美元额度 30 天",
-  "cat": "会员限免",
+  "cat": "领 Token",
   "desc": "ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots",
   "url": "https://app.devin.ai/chatgpt",
   "note": "需 ChatGPT Go/Plus/Pro 或管理员开通的 Business，免费版不行",
@@ -135,7 +171,11 @@
   "tags": [
    "免绑卡"
   ],
-  "deadline": "2027-01-03"
+  "deadline": "2027-01-03",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ]
  },
  {
   "id": "sensenova-token-plan",
@@ -335,7 +375,11 @@
   "note": "门槛高，需是被广泛使用项目的核心维护者，申请审核制",
   "detail": "领取：在官方页提交申请，说明你维护的开源项目和影响力。对象是核心维护者或维护被广泛使用公开项目的人；项目不符合标准但对生态重要，也可以在申请时说明理由。审核通过后得 6 个月免费 ChatGPT Pro。",
   "date": "2026-12-23",
-  "img": "https://developers.openai.com/open-graph.png"
+  "img": "https://developers.openai.com/open-graph.png",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ]
  },
  {
   "id": "avatar-dlc",
@@ -509,7 +553,11 @@
   "note": "贡献门槛高，5-7 个工作日审核",
   "date": "2026-12-23",
   "detail": "领取：在活动页用 GitHub 账号申请开源贡献者计划，审核通过后得 1 个月 Ultra 和 20000 Credits。门槛较高：账号年限和近 90 天贡献活跃度都有要求，审核约 5-7 个工作日。",
-  "img": "https://img.alicdn.com/imgextra/i2/O1CN01f0u7B1Cg44I2R3ig_!!6000000003874-0-tps-1200-630.jpg"
+  "img": "https://img.alicdn.com/imgextra/i2/O1CN01f0u7B1Cg44I2R3ig_!!6000000003874-0-tps-1200-630.jpg",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ]
  },
  {
   "id": "replit",
@@ -521,7 +569,11 @@
   "note": "注意取消节点，避免活动结束后自动续费",
   "date": "2026-12-22",
   "detail": "领取：节日活动页登录 Replit 账号领取 2 个月 Pro，截止 2027-01-01。注意活动结束后可能自动续费，领完记好取消节点，提前关掉续费。",
-  "img": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/cacb8e0e-cf1e-4f8f-bc91-d3d07dfd7f00/width=1200,quality=80,fit=scale-down,format=jpeg"
+  "img": "https://replit.com/cdn-cgi/imagedelivery/3caXs657xcWBvFz04GwEnw/cacb8e0e-cf1e-4f8f-bc91-d3d07dfd7f00/width=1200,quality=80,fit=scale-down,format=jpeg",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ]
  },
  {
   "id": "grok",
@@ -532,7 +584,11 @@
   "deadline": "本周，未注明具体日期",
   "note": "资格以页面为准，信息源为社交平台帖，非官方活动页",
   "date": "2026-12-22",
-  "detail": "领取：社交平台帖子称 Grok 首月免费，有地区限制，资格以官方页面为准。注意这不是官方活动页，点进去先看清价格再确认，别被原价订阅。"
+  "detail": "领取：社交平台帖子称 Grok 首月免费，有地区限制，资格以官方页面为准。注意这不是官方活动页，点进去先看清价格再确认，别被原价订阅。",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ]
  },
  {
   "id": "goodnotes-app",
