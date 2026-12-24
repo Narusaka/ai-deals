@@ -1,5 +1,19 @@
 [
  {
+  "id": "inferaft-free",
+  "title": "Inferaft 免费档每天 500 万 DeepSeek tokens",
+  "cat": "领 Token",
+  "desc": "免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens",
+  "url": "https://inferaft.com/pricing",
+  "note": "任意 5 小时最多 200 万，UTC 零点重置",
+  "detail": "限制：免绑卡、无需套餐。每天 500 万 tokens（输入+输出，UTC 00:00 重置），任意 5 小时最多 200 万，并发 2 个请求；仅 DeepSeek V4.1 Flash，其他模型需付费。免费档到 2027 年 3 月 30 日。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2027-03-30"
+ },
+ {
   "id": "claude-holiday-double",
   "title": "Claude 圣诞双倍额度 + 手动重置一次",
   "cat": "会员限免",

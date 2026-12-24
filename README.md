@@ -4,13 +4,14 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 58 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 59 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Inferaft 免费档每天 500 万 DeepSeek tokens | 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens | 2027-03-30 | [去领取](https://inferaft.com/pricing) |
 | Neuralwatt 每日约 8100 万 DeepSeek Token | 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token | 2027-03-31 | [去领取](https://portal.neuralwatt.com/pricing) |
 | 商汤 SenseNova Token Plan 公测免费 | 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型 | 公测期 | [去领取](https://www.sensenova.cn/en/token-plan) |
 | Deepgram 新账号送 200 美元额度 | 语音 API 新账号送 200 美元免费额度，免绑卡不过期 | 长期 | [去领取](https://deepgram.com/pricing) |
