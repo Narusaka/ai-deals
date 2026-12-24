@@ -4,13 +4,14 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 74 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 75 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Nutrient 文档抽取API送500美元额度 | 云端Data Extraction API，发票扫描件抽结构化数据 | 领取后3个月 | [去领取](https://www.nutrient.io/api/data-extraction-api/credits-promo/) |
 | 支付宝AI福利社8家打包送Tokens | 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领 | 2026-12-28 | [去领取](https://www.alipay.com/) |
 | CapCut AI 大赛免费30000积分跑Seedance | ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频 | 2027-02-20 | [去领取](https://adcawards.org/ai-filmmaking-capcut-ai/) |
 | OpenAI 数据共享每天最高1100万免费Tokens | 允许OpenAI用指定项目数据改进模型，换每日免费额度 | 长期 | [去领取](https://platform.openai.com/settings/organization/data-controls/sharing) |

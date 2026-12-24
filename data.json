@@ -1,5 +1,19 @@
 [
  {
+  "id": "nutrient-500",
+  "title": "Nutrient 文档抽取API送500美元额度",
+  "cat": "领 Token",
+  "desc": "云端Data Extraction API，发票扫描件抽结构化数据",
+  "url": "https://www.nutrient.io/api/data-extraction-api/credits-promo/",
+  "note": "免绑卡，领取日起3个月有效",
+  "detail": "限制：额度用于云端 Data Extraction API；有效期从领取日起算三个月，等真有文档批量处理时再领取。免绑卡。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "领取后3个月"
+ },
+ {
   "id": "alipay-ai-welfare",
   "title": "支付宝AI福利社8家打包送Tokens",
   "cat": "领 Token",
