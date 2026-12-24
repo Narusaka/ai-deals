@@ -31,7 +31,7 @@
   "id": "claude-duet-500",
   "title": "Claude Duet 每周 500 美元额度",
   "cat": "会员限免",
-  "desc": "符合条件的付费账户每周 00 Duet 额度，支持 Opus 5.6",
+  "desc": "符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6",
   "url": "https://claude.ai/duet",
   "note": "需 Claude 付费账号，部分账户每 24 小时限用 5",
   "detail": "限制：需符合条件的 Claude 付费账号，额度仅限 Duet 使用。打开 Duet 后在 Settings 到 Usage 查每周 500 美元是否到账。部分账户每 24 小时限用 75 美元，别攒到最后一天。",
@@ -101,10 +101,10 @@
   "id": "maxlayer-100",
   "title": "Maxlayer 新用户送 100 美元云额度免绑卡",
   "cat": "云算力",
-  "desc": "邮箱验证到账 00，30 天有效，可部署应用和数据库",
+  "desc": "邮箱验证到账 100 美元，30 天有效，可部署应用和数据库",
   "url": "https://maxlayer.cloud/campaign/try-max",
   "note": "新用户免绑卡，额度不能付模型调用",
-  "detail": "领取：打开活动页用邮箱注册，点确认邮件里的链接后 00 到账。免绑卡，额度 30 天有效、过期收回，可部署应用和托管数据库，按小时计费。注意额度不能用于模型调用。",
+  "detail": "领取：打开活动页用邮箱注册，点确认邮件里的链接后 100 美元到账。免绑卡，额度 30 天有效、过期收回，可部署应用和托管数据库，按小时计费。注意额度不能用于模型调用。",
   "date": "2026-12-24",
   "tags": [
    "免绑卡"
@@ -115,7 +115,7 @@
   "id": "gcp-conversational-1600",
   "title": "Google Cloud 对话智能体送 1600 美元赠金",
   "cat": "云算力",
-  "desc": "新用户首次使用自动激活，Flows 00 + Playbooks 000，一年有效",
+  "desc": "新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效",
   "url": "https://cloud.google.com/products/conversational-agents/pricing",
   "note": "只能用在 Conversational Agents 产品，不是通用云额度",
   "detail": "领取：新用户首次使用 Conversational Agents 时自动激活赠金，Flows 600 美元、Playbooks 1000 美元，12 个月过期。注意只能抵扣该对话智能体产品的用量，不能当通用 Google Cloud 额度用。",
@@ -127,10 +127,10 @@
   "id": "devin-chatgpt",
   "title": "Devin 连 ChatGPT 送 200 美元额度 30 天",
   "cat": "会员限免",
-  "desc": "ChatGPT 付费套餐连 Devin 免绑卡领 00 云端额度，含 Bots",
+  "desc": "ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots",
   "url": "https://app.devin.ai/chatgpt",
   "note": "需 ChatGPT Go/Plus/Pro 或管理员开通的 Business，免费版不行",
-  "detail": "领取：打开活动页用 ChatGPT 账号登录授权，绑 GitHub，选 Free with ChatGPT。免绑卡、不用订阅 Devin，1 月 3 日前兑换，兑换起 30 天有效。注意：00 是 Devin 云端运行额度，模型调用走你自己 ChatGPT 套餐额度，不是免费送 Max 会员。",
+  "detail": "领取：打开活动页用 ChatGPT 账号登录授权，绑 GitHub，选 Free with ChatGPT。免绑卡、不用订阅 Devin，1 月 3 日前兑换，兑换起 30 天有效。注意：200 美元是 Devin 云端运行额度，模型调用走你自己 ChatGPT 套餐额度，不是免费送 Max 会员。",
   "date": "2026-12-24",
   "tags": [
    "免绑卡"
