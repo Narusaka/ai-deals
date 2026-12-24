@@ -1,6 +1,6 @@
 import json, datetime
 d=json.load(open('data.json'))
-cats=['领 Token','会员限免','游戏限免','云算力','域名','话费流量']
+cats=['领 Token','会员限免','游戏限免','云算力','域名','话费流量','我是学生']
 today=datetime.date.today().isoformat()
 out=[f"# AI 羊毛站 · sitohsu.com\n",
 "每日更新的免费活动汇总：免费 Token、会员限免、游戏限免、云算力、免费域名、话费流量。\n",

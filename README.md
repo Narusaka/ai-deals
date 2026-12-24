@@ -78,6 +78,19 @@
 | 年底过期积分短信兑话费（移动/联通/电信） | 三家运营商积分年底过期，短信指令直接兑话费 | 2026-12-31 | [去领取](https://linux.do/t/topic/3405684) |
 | 中国广电每月 50GB 流量 | 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准） | 2026-12-31 | [去领取](https://www.10099.com.cn/) |
 
+## 我是学生
+
+| 活动 | 说明 | 截止 | 入口 |
+|---|---|---|---|
+| Atlantic Cape 社区大学 .edu 邮箱 | 新泽西州社区大学开放录取免申请费，1–2 天拿真实 student.atlanticcape.edu 邮箱、学生 ID 和录取信 | 常驻免费档 | [去领取](https://atlantic.elluciancrmrecruit.com/Apply) |
+| Otero College 免费 .edu 邮箱 | 科罗拉多州社区大学同款 Ellucian 招生系统，免申请费、不选课 0 元拿真实 .edu 邮箱与学籍 | 常驻免费档 | [去领取](https://ojc.elluciancrmrecruit.com/Apply) |
+| Northampton 社区大学极速 .edu | 宾夕法尼亚州社区大学，挂美国节点用 Gmail 首次入学申请，2–3 小时极速下发学生 ID 和真实 .edu 邮箱 | 常驻免费档 | [去领取](https://www.northampton.edu/) |
+| Maricopa 社区大学 @maricopa.edu | 亚利桑那州社区大学，自带完整 Google 教育版套件的 @maricopa.edu 邮箱，适合重度谷歌生态 | 常驻免费档 | [去领取](https://www.maricopa.edu/become-student) |
+| DuckMail 临时教育邮局 (.edu.kg) | 免注册秒开 .edu.kg 临时邮箱，自带免费无鉴权 API 可直接接入自动化批量收验证码 | 常驻免费档 | [去领取](https://duckmail.sbs/) |
+| 1TempMail EDU 临时教育邮箱 | 免注册一键生成 .edu.kg 临时邮箱，7 天有效期并自动刷新收件箱，零门槛过常规教育试用 | 常驻免费档 | [去领取](https://1tempmail.com/edu-mail/) |
+| EduTempMail 中文临时教育邮箱 | 打开即用的 .edu.gr 临时教育收件箱，纯中文界面操作零门槛，适合短时接收验证码 | 常驻免费档 | [去领取](https://tempmail.edu.gr/zh/) |
+| EU.org 免费教育三级域 (edu.eu.org) | 免费申请专属 edu.eu.org 域名，过审后接入 Cloudflare 邮箱路由即可无限自建 @xxx.edu.eu.org 别名邮局 | 未注明 | [去领取](https://nic.eu.org/) |
+
 ## 贡献
 发现新的羊毛活动？欢迎提 Issue 或 PR 修改 `data.json`，合并后会同步到 sitohsu.com。
 
