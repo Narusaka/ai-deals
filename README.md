@@ -4,13 +4,14 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 75 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 77 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| WorkBuddy Hy4.1 Flash限免到1月底 | 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用 | 2027-01-31 | [去领取](https://www.workbuddy.ai/) |
 | Nutrient 文档抽取API送500美元额度 | 云端Data Extraction API，发票扫描件抽结构化数据 | 领取后3个月 | [去领取](https://www.nutrient.io/api/data-extraction-api/credits-promo/) |
 | 支付宝AI福利社8家打包送Tokens | 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领 | 2026-12-28 | [去领取](https://www.alipay.com/) |
 | CapCut AI 大赛免费30000积分跑Seedance | ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频 | 2027-02-20 | [去领取](https://adcawards.org/ai-filmmaking-capcut-ai/) |
@@ -62,6 +63,7 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Epic免费游戏《Courier of the Dead》 | 原价6.99美元，免费至2027-01-03 | 2027-01-03 | [去领取](https://store.epicgames.com/zh-CN/free-games) |
 | 《降世神通：传奇》塔加 DLC 免费 | 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留 | 2026-12-27 | [去领取](https://store.steampowered.com) |
 | Steam 两款独立游戏限时免费 | 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元 | 2026-12-24 | [去领取](https://store.steampowered.com) |
 | Steam《掠食 Prey》免费 Key | 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得 | 2026-12-24 01:00 开始，领完为止 | [去领取](https://gaming.lenovo.com) |

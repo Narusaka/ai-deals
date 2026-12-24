@@ -1,5 +1,38 @@
 [
  {
+  "id": "workbuddy-hy41",
+  "title": "WorkBuddy Hy4.1 Flash限免到1月底",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ],
+  "desc": "腾讯混元Hy4.1 Flash，WorkBuddy里免费使用",
+  "url": "https://www.workbuddy.ai/",
+  "note": "限免至2027-01-31",
+  "detail": "限制：WorkBuddy内限免使用，截止2027-01-31。",
+  "date": "2026-12-25",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2027-01-31",
+  "icon": "workbuddy-ai"
+ },
+ {
+  "id": "epic-courier-dead",
+  "title": "Epic免费游戏《Courier of the Dead》",
+  "cat": "游戏限免",
+  "desc": "原价6.99美元，免费至2027-01-03",
+  "url": "https://store.epicgames.com/zh-CN/free-games",
+  "note": "免绑卡，账号领取",
+  "detail": "限制：Epic账号免费领取，截止2027-01-03。",
+  "date": "2026-12-25",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2027-01-03"
+ },
+ {
   "id": "nutrient-500",
   "title": "Nutrient 文档抽取API送500美元额度",
   "cat": "领 Token",
