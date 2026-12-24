@@ -1,5 +1,86 @@
 [
  {
+  "id": "alipay-ai-welfare",
+  "title": "支付宝AI福利社8家打包送Tokens",
+  "cat": "领 Token",
+  "desc": "支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领",
+  "url": "https://www.alipay.com/",
+  "note": "12月28日关窗，部分需小额付费",
+  "detail": "限制：12月28日关窗；蚂蚁0元2000 Credits、智谱7天6000万Tokens、千问100万Tokens免费；七牛0.01元、Kimi充1元等需小额付费。入口支付宝搜「AI福利社」。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "2026-12-28",
+  "icon": "alipay-com"
+ },
+ {
+  "id": "capcut-adc-30000",
+  "title": "CapCut AI 大赛免费30000积分跑Seedance",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ],
+  "desc": "ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频",
+  "url": "https://adcawards.org/ai-filmmaking-capcut-ai/",
+  "note": "满18岁且非学生才能参加，先申请积分",
+  "detail": "注册限制：参赛者须满18岁，学生身份不能参加此类别（用非学生账号报名）；需注册ADC和CapCut账号，先申请积分再制作，积分1-3工作日到账；主题The Solo Agency，作品至少1分钟且60%在CapCut Video Studio制作；积分申请截止2027-02-20，作品提交截止2027-03-05。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2027-02-20",
+  "icon": "seedance-ai"
+ },
+ {
+  "id": "openai-data-sharing",
+  "title": "OpenAI 数据共享每天最高1100万免费Tokens",
+  "cat": "领 Token",
+  "desc": "允许OpenAI用指定项目数据改进模型，换每日免费额度",
+  "url": "https://platform.openai.com/settings/organization/data-controls/sharing",
+  "note": "需资格+API账户正余额，数据会被用于训练",
+  "detail": "限制：设置页看到 eligible 才有资格；API 账户需保持正余额，超额正常计费；共享项目输入输出会被用于改进模型，私人项目别开。Build档275万/天，Launch/Grow 1100万/天，UTC 00:00刷新。",
+  "date": "2026-12-24",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "长期"
+ },
+ {
+  "id": "westvalley-edu",
+  "title": "West Valley College 免费非学分课拿 edu 邮箱",
+  "cat": "我是学生",
+  "desc": "在线申请不用SSN不用加州 residency，48小时发学生ID和学校邮箱",
+  "url": "https://www.westvalley.edu/schools/continuing-education/application/",
+  "note": "真实姓名申请，每年至少修一门课保活",
+  "detail": "限制：非学分课程免费；在线 Noncredit Application 不用 SSN/ITIN、不用验 in-state residency；批后48小时内发学生ID和学校邮箱；每年至少修一门课账号才保持活跃。",
+  "date": "2026-12-24",
+  "tags": [
+   "我是学生",
+   "免绑卡"
+  ],
+  "deadline": "长期"
+ },
+ {
+  "id": "gcp-express-90",
+  "title": "Google Cloud Express 90天免绑卡 Gemini",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token",
+   "云算力"
+  ],
+  "desc": "新 Gmail 注册 Express Mode 直接拿 API Key，90天免费",
+  "url": "https://console.cloud.google.com/expressmode",
+  "note": "须干净新号，领过300刀赠金的老号无资格",
+  "detail": "限制：必须用没领过300美元赠金的新 Gmail；控制台别点升级否则强制绑卡；429限流切换 eu/us 区。",
+  "date": "2026-12-24",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "未注明"
+ },
+ {
   "id": "croli-9100",
   "title": "Croli 免费 9100 积分跑 Opus",
   "cat": "领 Token",

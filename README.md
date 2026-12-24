@@ -4,13 +4,17 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 69 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 74 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| 支付宝AI福利社8家打包送Tokens | 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领 | 2026-12-28 | [去领取](https://www.alipay.com/) |
+| CapCut AI 大赛免费30000积分跑Seedance | ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频 | 2027-02-20 | [去领取](https://adcawards.org/ai-filmmaking-capcut-ai/) |
+| OpenAI 数据共享每天最高1100万免费Tokens | 允许OpenAI用指定项目数据改进模型，换每日免费额度 | 长期 | [去领取](https://platform.openai.com/settings/organization/data-controls/sharing) |
+| Google Cloud Express 90天免绑卡 Gemini | 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费 | 未注明 | [去领取](https://console.cloud.google.com/expressmode) |
 | Croli 免费 9100 积分跑 Opus | 注册100+装客户端2000+签到100/天+前7天1000/天 | 公测期 | [去领取](https://croli.net) |
 | Grok for Startups 半年免费额度 | 有产品官网+同域名邮箱就能申请，人工审核 | 长期 | [去领取](https://grok.com/startups) |
 | Inferaft 免费档每天 500 万 DeepSeek tokens | 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens | 2027-03-30 | [去领取](https://inferaft.com/pricing) |
@@ -102,6 +106,7 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| West Valley College 免费非学分课拿 edu 邮箱 | 在线申请不用SSN不用加州 residency，48小时发学生ID和学校邮箱 | 长期 | [去领取](https://www.westvalley.edu/schools/continuing-education/application/) |
 | Atlantic Cape 社区大学 .edu 邮箱 | 新泽西州社区大学开放录取免申请费，1–2 天拿真实 student.atlanticcape.edu 邮箱、学生 ID 和录取信 | 常驻免费档 | [去领取](https://atlantic.elluciancrmrecruit.com/Apply) |
 | Otero College 免费 .edu 邮箱 | 科罗拉多州社区大学同款 Ellucian 招生系统，免申请费、不选课 0 元拿真实 .edu 邮箱与学籍 | 常驻免费档 | [去领取](https://ojc.elluciancrmrecruit.com/Apply) |
 | Northampton 社区大学极速 .edu | 宾夕法尼亚州社区大学，挂美国节点用 Gmail 首次入学申请，2–3 小时极速下发学生 ID 和真实 .edu 邮箱 | 常驻免费档 | [去领取](https://www.northampton.edu/) |
