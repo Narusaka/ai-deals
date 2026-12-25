@@ -4,7 +4,7 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 78 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 80 条活动 · 更新于 2026-12-25 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
@@ -39,6 +39,8 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| 千问办公28+98会员免费领 | 发消息领28元礼包，绑电商商家领98元会员2000积分 | 2026-12-31 | [去领取](https://qwenwork.cn/) |
+| ChatGPT Business首月0元5席位 | 5个标准席位首月0元，省125美元，含Codex | 未注明 | [去领取](https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H) |
 | Termius 学生免费 Pro+Team 全部功能 | GitHub 学生包免费 SSH 客户端，多设备同步 | 长期 | [去领取](https://termius.com/education) |
 | Grok for Builders 免费 Ultra 会员 | 开发者/开源维护者申请，每月 200 美元 Ultra | 长期 | [去领取](https://grok.com/builders) |
 | 听课免费领 1 个月 Claude Max | Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码 | 2027-01-08 | [去领取](https://luma.com/elt7174s) |

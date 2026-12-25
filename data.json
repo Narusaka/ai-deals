@@ -1,5 +1,43 @@
 [
  {
+  "id": "qwenwork-28-98",
+  "title": "千问办公28+98会员免费领",
+  "cat": "会员限免",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ],
+  "desc": "发消息领28元礼包，绑电商商家领98元会员2000积分",
+  "url": "https://qwenwork.cn/",
+  "note": "免绑卡，填闲鱼信息绑商家",
+  "detail": "步骤：下载千问办公登录发消息弹28元礼包；头像-行业模式-电商经营-领98元福利，平台选其他填闲鱼昵称/链接/ID。官方活动有效期至2026-12-31。",
+  "date": "2026-12-25",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2026-12-31",
+  "icon": "qwenwork-cn"
+ },
+ {
+  "id": "chatgpt-business-free",
+  "title": "ChatGPT Business首月0元5席位",
+  "cat": "会员限免",
+  "cats": [
+   "会员限免",
+   "领 Token"
+  ],
+  "desc": "5个标准席位首月0元，省125美元，含Codex",
+  "url": "https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H",
+  "note": "需绑卡，资格账号才有",
+  "detail": "限制：不是每个人都有资格，结账显示原价125美元不要确认；需绑卡验证首月0元，第二月起每席位25美元自动续费，开通后立即关自动续订。",
+  "date": "2026-12-25",
+  "tags": [
+   "需绑卡"
+  ],
+  "deadline": "未注明",
+  "icon": "chatgpt-com"
+ },
+ {
   "id": "epic-sea-of-stars",
   "title": "Epic免费游戏《Sea of Stars: Sunset Edition》",
   "cat": "游戏限免",
