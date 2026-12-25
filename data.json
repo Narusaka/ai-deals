@@ -1,5 +1,20 @@
 [
  {
+  "id": "youcom-100",
+  "title": "You.com免费100美元搜索额度",
+  "cat": "领 Token",
+  "desc": "注册10美元，绑GitHub或工作邮箱验证再得90美元",
+  "url": "https://you.com/platform",
+  "note": "免绑卡",
+  "detail": "搜索API 5美元/千次，约2万次。API Key只显示一次，弹窗关闭前复制保存。",
+  "date": "2026-12-25",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "未注明",
+  "icon": "you-com"
+ },
+ {
   "id": "qwenwork-28-98",
   "title": "千问办公28+98会员免费领",
   "cat": "会员限免",

@@ -4,13 +4,14 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 80 条活动 · 更新于 2026-12-25 · 觉得有用点个 ⭐ Star 支持一下
+共 81 条活动 · 更新于 2026-12-25 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| You.com免费100美元搜索额度 | 注册10美元，绑GitHub或工作邮箱验证再得90美元 | 未注明 | [去领取](https://you.com/platform) |
 | WorkBuddy Hy4.1 Flash限免到1月底 | 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用 | 2027-01-31 | [去领取](https://www.workbuddy.ai/) |
 | Nutrient 文档抽取API送500美元额度 | 云端Data Extraction API，发票扫描件抽结构化数据 | 领取后3个月 | [去领取](https://www.nutrient.io/api/data-extraction-api/credits-promo/) |
 | 支付宝AI福利社8家打包送Tokens | 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领 | 2026-12-28 | [去领取](https://www.alipay.com/) |
