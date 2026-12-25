@@ -4,7 +4,7 @@
 
 **👉 在线版（卡片式浏览、弹窗看领取步骤）：https://sitohsu.com**
 
-共 77 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
+共 78 条活动 · 更新于 2026-12-24 · 觉得有用点个 ⭐ Star 支持一下
 
 
 ## 领 Token
@@ -63,6 +63,7 @@
 
 | 活动 | 说明 | 截止 | 入口 |
 |---|---|---|---|
+| Epic免费游戏《Sea of Stars: Sunset Edition》 | 原价34.99美元，免费至2026-12-26 00:00 | 2026-12-26 00:00 | [去领取](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) |
 | Epic免费游戏《Courier of the Dead》 | 原价6.99美元，免费至2027-01-03 | 2027-01-03 | [去领取](https://store.epicgames.com/zh-CN/free-games) |
 | 《降世神通：传奇》塔加 DLC 免费 | 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留 | 2026-12-27 | [去领取](https://store.steampowered.com) |
 | Steam 两款独立游戏限时免费 | 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元 | 2026-12-24 | [去领取](https://store.steampowered.com) |

@@ -1,5 +1,19 @@
 [
  {
+  "id": "epic-sea-of-stars",
+  "title": "Epic免费游戏《Sea of Stars: Sunset Edition》",
+  "cat": "游戏限免",
+  "desc": "原价34.99美元，免费至2026-12-26 00:00",
+  "url": "https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97",
+  "note": "免绑卡，账号领取",
+  "detail": "限制：Epic账号0元领取，截止2026-12-26 00:00上海时间。",
+  "date": "2026-12-25",
+  "tags": [
+   "免绑卡"
+  ],
+  "deadline": "2026-12-26 00:00"
+ },
+ {
   "id": "workbuddy-hy41",
   "title": "WorkBuddy Hy4.1 Flash限免到1月底",
   "cat": "领 Token",
