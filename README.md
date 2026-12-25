@@ -1,12 +1,25 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 82 条活动
+在线站点：https://sitohsu.com · 共 85 条活动
 
 觉得有用给个 Star ⭐
 
 
+## 游戏限免
+
+- [Epic《DEATHLOOP》免费领](https://store.epicgames.com/p/deathloop) — 原价59.99美元，免费至12月27日00时。（截止 2026-12-27）
+- [GOG《Memoria》免费领](https://www.gog.com/game/memoria) — 奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。（截止 2026-12-28）
+- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
+- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
+- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
+- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
+- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
+- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
+- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
+
 ## 领 Token
 
+- [MOSS-MOVA-1.1 限时 0 积分视频生成](https://platform.moss.cn/en/docs/models/moss-mova-1.1) — 限时免费，不扣积分，文本或首尾帧生成4-15秒带声音MP4。（截止 未注明）
 - [ZCode 圣诞送 1 亿 GLM-5.4 Token](https://x.com/zcode_ai/status/2136417258276569553) — 每账号 1 亿 Token，首轮 12月25日21时已开，第二轮 12月27日0时。最新版 App 内弹窗领取，Start Plan 使用，12月28日09时失效。（截止 2026-12-27）
 - [You.com免费100美元搜索额度](https://you.com/platform) — 注册10美元，绑GitHub或工作邮箱验证再得90美元（截止 未注明）
 - [千问办公28+98会员免费领](https://qwenwork.cn/) — 发消息领28元礼包，绑电商商家领98元会员2000积分（截止 2026-12-31）
@@ -75,16 +88,6 @@
 - [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
 - [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
 - [Goodnotes 极速版永久会员](https://growth.goodnotes-app.cn/s/m) — 永久特别会员活动（截止 未注明）
-
-## 游戏限免
-
-- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
-- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
-- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
-- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
-- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
-- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
-- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
 
 ## 我是学生
 
