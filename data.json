@@ -1,5 +1,59 @@
 [
   {
+    "id": "epic-deathloop-free",
+    "title": "Epic《DEATHLOOP》免费领",
+    "cat": "游戏限免",
+    "cats": [
+      "游戏限免"
+    ],
+    "tags": [
+      "免绑卡"
+    ],
+    "note": "免绑卡",
+    "date": "2026-12-26",
+    "deadline": "2026-12-27",
+    "url": "https://store.epicgames.com/p/deathloop",
+    "icon": "epicgames-com",
+    "desc": "原价59.99美元，免费至12月27日00时。",
+    "detail": "领取：Epic 商店页免费领取。限制：2025年送过，先看库里有没有。"
+  },
+  {
+    "id": "moss-mova-free",
+    "title": "MOSS-MOVA-1.1 限时 0 积分视频生成",
+    "cat": "领 Token",
+    "cats": [
+      "领 Token"
+    ],
+    "tags": [
+      "免绑卡"
+    ],
+    "note": "免绑卡",
+    "date": "2026-12-26",
+    "deadline": "未注明",
+    "url": "https://platform.moss.cn/en/docs/models/moss-mova-1.1",
+    "icon": "platform-moss-cn",
+    "desc": "限时免费，不扣积分，文本或首尾帧生成4-15秒带声音MP4。",
+    "detail": "领取：MOSS 平台调用。限制：限时免费，截止未公布。"
+  },
+  {
+    "id": "gog-memoria-free",
+    "title": "GOG《Memoria》免费领",
+    "cat": "游戏限免",
+    "cats": [
+      "游戏限免"
+    ],
+    "tags": [
+      "免绑卡"
+    ],
+    "note": "免绑卡",
+    "date": "2026-12-26",
+    "deadline": "2026-12-28",
+    "url": "https://www.gog.com/game/memoria",
+    "icon": "gog-com",
+    "desc": "奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。",
+    "detail": "领取：GOG 页面免费领取。限制：仅英语/俄语，无中文。"
+  },
+  {
     "id": "zcode-glm54-100m",
     "title": "ZCode 圣诞送 1 亿 GLM-5.4 Token",
     "cat": "领 Token",
