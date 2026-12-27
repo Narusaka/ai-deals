@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 95 条活动
+在线站点：https://sitohsu.com · 共 96 条活动
 
 觉得有用给个 Star ⭐
 
@@ -58,6 +58,7 @@
 - [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
 - [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
 - [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
+- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 
 ## 会员限免
 
@@ -97,6 +98,7 @@
 - [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
 - [O&O AutoBackup 8 假期赠送完整版](https://www.oo-software.com/en/special/holiday-gift) — 自动备份工具完整版免费，1台PC无订阅，价值19.90欧元（截止 未注明）
 - [Astra 学生档免费 6 个月 Pro 网站防护](https://www.getastra.com/github-student-developer-pack) — GitHub 学生包免费 Pro：网站防火墙、恶意代码扫描、漏洞审计，免绑卡（截止 长期）
+- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 
 ## 我是学生
 
