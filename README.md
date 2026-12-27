@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 90 条活动
+在线站点：https://sitohsu.com · 共 95 条活动
 
 觉得有用给个 Star ⭐
 
@@ -56,6 +56,8 @@
 - [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
 - [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
 - [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
+- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
+- [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
 
 ## 会员限免
 
@@ -91,6 +93,10 @@
 - [Goodnotes 极速版永久会员](https://growth.goodnotes-app.cn/s/m) — 永久特别会员活动（截止 未注明）
 - [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
 - [Keepr Pro Lifetime 终生版 0 美元](https://apps.apple.com/us/app/keepr-video-photo-organizer/id6805253423) — 美区 App Store 内购 Keepr Pro Lifetime 现价 0.00 美元，滑动整理照片视频（截止 未注明）
+- [Three Routes Lifetime Pro 终生版免费](https://apps.apple.com/app/id6823810305) — 跑步步行骑行路线规划App，Lifetime Pro内购现价0美元，免费至12月31日（截止 2026-12-31）
+- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
+- [O&O AutoBackup 8 假期赠送完整版](https://www.oo-software.com/en/special/holiday-gift) — 自动备份工具完整版免费，1台PC无订阅，价值19.90欧元（截止 未注明）
+- [Astra 学生档免费 6 个月 Pro 网站防护](https://www.getastra.com/github-student-developer-pack) — GitHub 学生包免费 Pro：网站防火墙、恶意代码扫描、漏洞审计，免绑卡（截止 长期）
 
 ## 我是学生
 
