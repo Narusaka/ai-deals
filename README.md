@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 85 条活动
+在线站点：https://sitohsu.com · 共 90 条活动
 
 觉得有用给个 Star ⭐
 
@@ -39,7 +39,7 @@
 - [Inferaft 免费档每天 500 万 DeepSeek tokens](https://inferaft.com/pricing) — 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens（截止 2027-03-30）
 - [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
 - [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
-- [Kiro 首次升 Pro 送 10,000 积分](https://kiro.dev/pricing/) — Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期（截止 2027-01-01 08:00）
+- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
 - [Neuralwatt 每日约 8100 万 DeepSeek Token](https://portal.neuralwatt.com/pricing) — 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token（截止 2027-03-31）
 - [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
 - [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
@@ -55,6 +55,7 @@
 - [Qoder 开源贡献者免费 1 个月 Ultra](https://qoder.com/zh/open-source-activity) — 免费 1 个月 Ultra，20,000 Credits，价值约 $200（截止 未注明）
 - [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
 - [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
+- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
 
 ## 会员限免
 
@@ -73,7 +74,7 @@
 - [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
 - [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
 - [Claude Pro 免费体验 7 天（邀请）](https://support.claude.com/en/articles/19096155) — Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领（截止 未注明）
-- [Kiro 首次升 Pro 送 10,000 积分](https://kiro.dev/pricing/) — Free 用户首次升级 Pro 当月剩余时间免费，积分 2 月 1 日过期（截止 2027-01-01 08:00）
+- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
 - [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
 - [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
 - [Datadog 学生版免费两年（GitHub 学生包）](https://studentpack.datadoghq.com) — 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡（截止 长期）
@@ -88,6 +89,8 @@
 - [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
 - [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
 - [Goodnotes 极速版永久会员](https://growth.goodnotes-app.cn/s/m) — 永久特别会员活动（截止 未注明）
+- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
+- [Keepr Pro Lifetime 终生版 0 美元](https://apps.apple.com/us/app/keepr-video-photo-organizer/id6805253423) — 美区 App Store 内购 Keepr Pro Lifetime 现价 0.00 美元，滑动整理照片视频（截止 未注明）
 
 ## 我是学生
 
@@ -115,6 +118,7 @@
 - [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
 - [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
 - [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
+- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
 
 ## 话费流量
 
@@ -130,3 +134,5 @@
 - [Yunamo 终身免费域名](https://yunamo.com/domains) — 免费领取终身子域名，可托管到 Cloudflare（截止 每月 16 日优惠码日）
 - [Northwest 免费域名 + 免费电话线](https://accounts.northwestregisteredagent.com) — 免费注册 .com 域名一年，续费免费，另送免费电话线路（截止 未注明）
 - [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
+- [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
+- [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
