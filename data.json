@@ -1320,5 +1320,96 @@
   "icon": "nameslink-com",
   "tags": [],
   "detail": "领取：注册 NamesLink AI 建站工具（含1000免费credits），用一句话生成一次网站预览（无需发布），在预览页领取0美元 .xyz 代金券注册域名。福利：.xyz域名首年免费、真实注册在自己名下，另有1000建站credits；同活动有2.99美元 .com升级分享offer（牌价11.65美元）。限制：无需学生邮箱、无需学籍证明，面向公众；每客户限1次；免费仅首年，续费按牌价约10-13美元/年；活动截止时间、是否需要绑卡官方页未注明，领取时以结算页为准，确认0美元再提交。"
+ },
+ {
+  "id": "three-routes-lifetime-pro-free",
+  "title": "Three Routes Lifetime Pro 终生版免费",
+  "cat": "会员限免",
+  "desc": "跑步步行骑行路线规划App，Lifetime Pro内购现价0美元，免费至12月31日",
+  "url": "https://apps.apple.com/app/id6823810305",
+  "deadline": "2026-12-31",
+  "note": "免绑卡；0元内购确认页非0就停；需iPhone，部分功能需iOS 26.4+",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "icon": "three-routes-app",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "领取：App Store下载 Three Routes，进App内购买 Three Routes Pro Lifetime，确认页必须显示0.00美元再确认，不是0元就停不要付款。福利：终生Pro，无限路线搜索、无限保存路线、五种地图图层；步行/跑步/骑行环线与A到B路线规划、100个离线地图区域、Apple Watch导航、GPX导出，无账号无广告。价格参考：2026-12-27核实App Store Lifetime为0.00美元（年付29.99美元、月付4.99美元，终生版原价未注明），开发者页称免费至2026-12-31。限制：iPhone（需iOS 17+，离线地图/地形图/绘图/骑行需iOS 26.4+），Apple Watch功能需兼容手表。"
+ },
+ {
+  "id": "openorange-free-trial",
+  "title": "OpenOrange 免费试用（帖子称共 20 美元额度）",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token",
+   "会员限免"
+  ],
+  "desc": "AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡",
+  "url": "https://openorange.ai/pricing/",
+  "deadline": "未注明",
+  "note": "免绑卡；20美元/7天官网未写明以Billing页为准",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "icon": "openorange-ai",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "领取：官网定价页点 Start free，用 GitHub/Apple/X 验证开通免费试用。福利：帖子称注册进 Sunport 工作区先送10美元额度、用完还能再领10美元、共20美元、7天有效需排队；官网只确认免费试用免绑卡、额度用完平台模型暂停不自动扣费，20美元金额和7天期限官网未写明，以账号 Billing 页实际显示为准，不要把帖子数字当承诺。限制：截止未注明；试用额度大概率领取即计时，建议能集中使用时再开。来源：https://linux.do/t/topic/3437103"
+ },
+ {
+  "id": "oo-autobackup-8-holiday-gift",
+  "title": "O&O AutoBackup 8 假期赠送完整版",
+  "cat": "会员限免",
+  "desc": "自动备份工具完整版免费，1台PC无订阅，价值19.90欧元",
+  "url": "https://www.oo-software.com/en/special/holiday-gift",
+  "deadline": "未注明",
+  "note": "免绑卡；填邮箱收许可证key；同页假期促销至12月30日",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "icon": "oo-software-com",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "领取：官网活动页填邮箱，点确认链接，许可证key和下载链接发到邮箱。福利：完整版、1台PC、无时间限制、无订阅、无购买义务，价值19.90欧元，不用填付款信息。限制：赠送截止官网未注明（同页假期促销到2026-12-30），建议尽快领了存key；Windows软件。来源：https://linux.do/t/topic/3437137"
+ },
+ {
+  "id": "unstructured-personal-150",
+  "title": "Unstructured Personal 送 150 美元额度",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token"
+  ],
+  "desc": "文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡",
+  "url": "https://www.unstructured.io/pricing",
+  "deadline": "未注明",
+  "note": "免绑卡；一次性额度非每月重置；额度有效期官方未注明",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "icon": "unstructured-io",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "领取：注册 Personal 档即含 150 美元一次性免费额度，官方明说 No card required。用途：把文档、图片、音频、视频处理成结构化数据供 AI 应用使用；参考价 Balanced 0.010美元/页（约15000页）、Fast 0.002美元/页、音频0.015美元/分钟、视频0.045美元/分钟。过期：**官方定价页未注明额度有效期/过期规则，也未写活动截止**，不能确认永不过期，以账号内余额显示为准。超额：所有处理只从预付余额扣，官方明说 Nothing is billed after the fact，不会事后出账；余额用完可从50美元起充值。限制：仅 Personal 个人档，Team 档无免费额度且需绑卡充值。"
+ },
+ {
+  "id": "astra-student",
+  "title": "Astra 学生档免费 6 个月 Pro 网站防护",
+  "cat": "会员限免",
+  "cats": [
+   "会员限免"
+  ],
+  "desc": "GitHub 学生包免费 Pro：网站防火墙、恶意代码扫描、漏洞审计，免绑卡",
+  "url": "https://www.getastra.com/github-student-developer-pack",
+  "deadline": "长期",
+  "note": "需 GitHub 学生包且 GitHub 资料设为公开；6 个月后如何处理官方未注明",
+  "date": "2026-12-27",
+  "added": "2026-12-27",
+  "icon": "getastra-com",
+  "tags": [
+   "我是学生",
+   "免绑卡"
+  ],
+  "detail": "领取：先通过 GitHub Student Developer Pack 学生验证，并把 GitHub 个人资料设为公开，再到 Astra 学生页领取 Pro 计划免费 6 个月（官网标价 144 美元），免绑卡。功能：网站防火墙（挡 SQL 注入、XSS、坏爬虫等攻击）、恶意代码扫描、安全漏洞审计。限制：**6 个月到期后是自动降级、停用还是收费，官方页面未注明**，到期前到账号里确认、别默认免费续。适用提醒：纯静态站或已在 Cloudflare 后面的站点用处有限，WordPress 或带登录后台的动态站更值得装。"
  }
 ]
