@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 96 条活动
+在线站点：https://sitohsu.com · 共 97 条活动
 
 觉得有用给个 Star ⭐
 
@@ -16,6 +16,7 @@
 - [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
 - [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
 - [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
+- [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
 
 ## 领 Token
 
