@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 101 条活动
+在线站点：https://sitohsu.com · 共 103 条活动
 
 觉得有用给个 Star ⭐
 
@@ -79,6 +79,7 @@
 - [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
 - [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
 - [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
+- [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
 
 ## 会员限免
 
@@ -149,3 +150,4 @@
 - [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
 - [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
 - [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
+- [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
