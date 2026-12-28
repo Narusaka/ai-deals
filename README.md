@@ -1,9 +1,26 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 99 条活动
+在线站点：https://sitohsu.com · 共 100 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 云算力
+
+- [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
+- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
+- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
+- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
+- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
+- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
+- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
+- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
+- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
+- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
+- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
+- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
+- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
+- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
 
 ## 游戏限免
 
@@ -113,22 +130,6 @@
 - [1TempMail EDU 临时教育邮箱](https://1tempmail.com/edu-mail/) — 免注册一键生成 .edu.kg 临时邮箱，7 天有效期并自动刷新收件箱，零门槛过常规教育试用（截止 常驻免费档）
 - [EduTempMail 中文临时教育邮箱](https://tempmail.edu.gr/zh/) — 打开即用的 .edu.gr 临时教育收件箱，纯中文界面操作零门槛，适合短时接收验证码（截止 常驻免费档）
 - [EU.org 免费教育三级域 (edu.eu.org)](https://nic.eu.org/) — 免费申请专属 edu.eu.org 域名，过审后接入 Cloudflare 邮箱路由即可无限自建 @xxx.edu.eu.org 别名邮局（截止 未注明）
-
-## 云算力
-
-- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
-- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
-- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
-- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
-- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
-- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
-- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
-- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
-- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
-- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
-- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
-- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
-- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
 
 ## 话费流量
 
