@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 97 条活动
+在线站点：https://sitohsu.com · 共 99 条活动
 
 觉得有用给个 Star ⭐
 
@@ -17,6 +17,7 @@
 - [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
 - [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
 - [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
+- [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
 
 ## 领 Token
 
@@ -135,6 +136,7 @@
 - [TextNow 免费美国 +1 手机号](https://www.textnow.com/) — 装 App 或网页连 Wi-Fi 送美加号，收发短信（截止 长期）
 - [年底过期积分短信兑话费（移动/联通/电信）](https://linux.do/t/topic/3405684) — 三家运营商积分年底过期，短信指令直接兑话费（截止 2026-12-31）
 - [中国广电每月 50GB 流量](https://www.10099.com.cn/) — 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准）（截止 2026-12-31）
+- [联通APP今日10点送话费 满200减50](https://new.xianbao.fun/kanong/7900532.html) — 今日10:00开抢：满200减50、满100减10、满20减2（截止 2026-12-28 今日10:00开抢）
 
 ## 域名
 
