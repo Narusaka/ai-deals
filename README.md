@@ -1,6 +1,6 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 103 条活动
+在线站点：https://sitohsu.com · 共 104 条活动
 
 觉得有用给个 Star ⭐
 
@@ -36,6 +36,7 @@
 - [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
 - [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
 - [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
+- [Epic《Alien: Isolation》免费领取](https://store.epicgames.com/p/alien-isolation) — 经典生存恐怖，原价 39.99 美元，限时免费入库（截止 2026-12-30 00:00）
 
 ## 领 Token
 
