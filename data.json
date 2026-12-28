@@ -1,5 +1,23 @@
 [
  {
+  "id": "devsky-free-vps",
+  "title": "Devsky 巴黎免费 VPS 4核8GB",
+  "cat": "云算力",
+  "cats": [
+   "云算力"
+  ],
+  "tags": [
+   "免绑卡"
+  ],
+  "note": "免绑卡，需排队，闲置30分钟回收",
+  "date": "2026-12-28",
+  "deadline": "未注明",
+  "url": "https://devsky.cloud",
+  "icon": "devsky-cloud",
+  "desc": "巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。",
+  "detail": "规格：巴黎 KVM，4 vCPU、8GB内存、30GB SSD，Debian，共享IPv4、无IPv6。领取：官网邮箱注册（实测免手机/免绑卡/免实名）→排队等空位→开通第一台免费机。限制：免费机闲置30分钟自动回收（有订阅除外），排队人数多、机器有限，$1/月订阅可插队（可选）。避坑：厂商上线约两周、无SLA、稳定性未知，别放重要数据；第二台起 $0.01/小时，注意别误开付费机。"
+ },
+ {
   "id": "simafri-free-vps",
   "title": "Simafri 免费 VPS 免绑卡带 root",
   "cat": "云算力",
