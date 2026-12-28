@@ -1,12 +1,13 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 100 条活动
+在线站点：https://sitohsu.com · 共 101 条活动
 
 觉得有用给个 Star ⭐
 
 
 ## 云算力
 
+- [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
 - [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
 - [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
 - [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
