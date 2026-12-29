@@ -1,5 +1,24 @@
 [
   {
+    "id": "epic-survivalists",
+    "title": "Epic《The Survivalists》免费领",
+    "cat": "游戏限免",
+    "cats": [
+      "游戏限免"
+    ],
+    "desc": "原价$24.99，合作生存冒险，猴子帮工",
+    "url": "https://store.epicgames.com/zh-CN/free-games",
+    "deadline": "2026-12-31 00:00",
+    "note": "0元入库；部分地区账号搜不到（限区）",
+    "date": "2026-12-30",
+    "added": "2026-12-30",
+    "icon": "epicgames-com",
+    "tags": [
+      "免绑卡"
+    ],
+    "detail": "内容：Epic每日限免《The Survivalists》原价$24.99，至2026-12-31 00:00上海时间0元入库。领取：登录Epic点获取0元结账。**限制：仅本体；部分地区账号商城搜不到此游戏（限区），搜不到即领不了**。"
+  },
+  {
     "id": "freestyle-free-vm",
     "title": "Freestyle 免费Linux云主机 每月200核小时",
     "cat": "云算力",
