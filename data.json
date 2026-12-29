@@ -1,5 +1,24 @@
 [
   {
+    "id": "freestyle-free-vm",
+    "title": "Freestyle 免费Linux云主机 每月200核小时",
+    "cat": "云算力",
+    "cats": [
+      "云算力"
+    ],
+    "desc": "单台最高4核8G32G，最多10台，每月200核小时+50GB流量",
+    "url": "https://www.freestyle.sh/",
+    "deadline": "",
+    "note": "免费档免绑卡，额度用完暂停下月重置",
+    "date": "2026-12-30",
+    "added": "2026-12-30",
+    "icon": "freestyle-sh",
+    "tags": [
+      "免绑卡"
+    ],
+    "detail": "内容：Freestyle 免费档每月200 vCPU小时、400 GiB内存小时、50GB流量，单台最高4核/8GB/32GB，最多10台同时运行。领取：Google登录注册。**限制：按分配资源计时，闲置也耗额度；额度用完硬停暂停，下月重置；绑卡验证扣$1自动退（免费档可不绑）**。避坑：适合跑任务/爬虫/Docker短时活，不适合24小时常驻（1核常驻约720核小时超额）；设闲置暂停省额度。来源：https://x.com/fzc8848848/status/2137904476493340774"
+  },
+  {
     "id": "hapdns-free-domain",
     "title": "HapDNS 免费二级域名一年",
     "cat": "域名",
