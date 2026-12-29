@@ -1,9 +1,25 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 110 条活动
+在线站点：https://sitohsu.com · 共 111 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 游戏限免
+
+- [Epic《The Survivalists》免费领](https://store.epicgames.com/zh-CN/free-games) — 原价$24.99，合作生存冒险，猴子帮工（截止 2026-12-31 00:00）
+- [Epic《DEATHLOOP》免费领](https://store.epicgames.com/p/deathloop) — 原价59.99美元，免费至12月27日00时。（截止 2026-12-27）
+- [GOG《Memoria》免费领](https://www.gog.com/game/memoria) — 奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。（截止 2026-12-28）
+- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
+- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
+- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
+- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
+- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
+- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
+- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
+- [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
+- [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
+- [Epic《Alien: Isolation》免费领取](https://store.epicgames.com/p/alien-isolation) — 经典生存恐怖，原价 39.99 美元，限时免费入库（截止 2026-12-30 00:00）
 
 ## 云算力
 
@@ -91,21 +107,6 @@
 - [年底过期积分短信兑话费（移动/联通/电信）](https://linux.do/t/topic/3405684) — 三家运营商积分年底过期，短信指令直接兑话费（截止 2026-12-31）
 - [中国广电每月 50GB 流量](https://www.10099.com.cn/) — 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准）（截止 2026-12-31）
 - [联通APP今日10点送话费 满200减50](https://new.xianbao.fun/kanong/7900532.html) — 今日10:00开抢：满200减50、满100减10、满20减2（截止 2026-12-28 今日10:00开抢）
-
-## 游戏限免
-
-- [Epic《DEATHLOOP》免费领](https://store.epicgames.com/p/deathloop) — 原价59.99美元，免费至12月27日00时。（截止 2026-12-27）
-- [GOG《Memoria》免费领](https://www.gog.com/game/memoria) — 奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。（截止 2026-12-28）
-- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
-- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
-- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
-- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
-- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
-- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
-- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
-- [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
-- [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
-- [Epic《Alien: Isolation》免费领取](https://store.epicgames.com/p/alien-isolation) — 经典生存恐怖，原价 39.99 美元，限时免费入库（截止 2026-12-30 00:00）
 
 ## 会员限免
 
