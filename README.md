@@ -1,9 +1,29 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 107 条活动
+在线站点：https://sitohsu.com · 共 108 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 云算力
+
+- [KmerHosting 法国免费VPS 256MB候补](https://kmerhosting.com/docs/services/free-vps) — 1核/256MB/3GB/月3GB流量，法国LXC，免绑卡候补审核（截止 ）
+- [Solare 新加坡免费服务器 1核5GB补货](https://me.solare.cc) — 新加坡节点免费机补货：1核/5GB内存/25GB磁盘，免绑卡，库存靠抢（截止 未注明，抢完为止）
+- [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
+- [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
+- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
+- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
+- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
+- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
+- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
+- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
+- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
+- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
+- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
+- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
+- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
+- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
+- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
 
 ## 领 Token
 
@@ -49,25 +69,6 @@
 - [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
 - [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 - [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
-
-## 云算力
-
-- [Solare 新加坡免费服务器 1核5GB补货](https://me.solare.cc) — 新加坡节点免费机补货：1核/5GB内存/25GB磁盘，免绑卡，库存靠抢（截止 未注明，抢完为止）
-- [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
-- [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
-- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
-- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
-- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
-- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
-- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
-- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
-- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
-- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
-- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
-- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
-- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
-- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
-- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
 
 ## 话费流量
 
