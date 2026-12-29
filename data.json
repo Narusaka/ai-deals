@@ -1,5 +1,24 @@
 [
   {
+    "id": "hapdns-free-domain",
+    "title": "HapDNS 免费二级域名一年",
+    "cat": "域名",
+    "cats": [
+      "域名"
+    ],
+    "desc": "开放后缀普通前缀免费注册1年，可委派自己NS",
+    "url": "https://hapdns.com",
+    "deadline": "",
+    "note": "免绑卡，需邀请码注册，到期前免费续期",
+    "date": "2026-12-29",
+    "added": "2026-12-29",
+    "icon": "hapdns-com",
+    "tags": [
+      "免绑卡"
+    ],
+    "detail": "内容：HapDNS 开放后缀下普通前缀二级域名完全免费，注册有效期通常1年，到期前控制台续期，官网未提续费收费。支持A/AAAA/CNAME/MX/TXT等记录，也可委派到自己的NS（如Cloudflare）。领取：注册账号选后缀填前缀。**限制：注册需邀请码，公开分享码 6FA0B1AA 可试（失效再找新的）；1-2位短前缀受控不开放普通用户**。避坑：到期后5天宽限+2天赎回，超7天释放；公益项目长期稳定性自担。"
+  },
+  {
     "id": "kmerhosting-free-vps",
     "title": "KmerHosting 法国免费VPS 256MB候补",
     "cat": "云算力",
