@@ -1,45 +1,13 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 104 条活动
+在线站点：https://sitohsu.com · 共 107 条活动
 
 觉得有用给个 Star ⭐
 
 
-## 云算力
-
-- [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
-- [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
-- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
-- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
-- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
-- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
-- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
-- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
-- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
-- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
-- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
-- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
-- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
-- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
-- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
-
-## 游戏限免
-
-- [Epic《DEATHLOOP》免费领](https://store.epicgames.com/p/deathloop) — 原价59.99美元，免费至12月27日00时。（截止 2026-12-27）
-- [GOG《Memoria》免费领](https://www.gog.com/game/memoria) — 奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。（截止 2026-12-28）
-- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
-- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
-- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
-- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
-- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
-- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
-- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
-- [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
-- [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
-- [Epic《Alien: Isolation》免费领取](https://store.epicgames.com/p/alien-isolation) — 经典生存恐怖，原价 39.99 美元，限时免费入库（截止 2026-12-30 00:00）
-
 ## 领 Token
 
+- [AMD Token Factory 每日免费API额度](https://developer.amd.com.cn/radeon/tokenfactory) — AMD中国 Radeon Cloud：每日5 pts免费调DeepSeek/GLM/Qwen/MiMo等模型（截止 2027-01-03）
 - [MOSS-MOVA-1.1 限时 0 积分视频生成](https://platform.moss.cn/en/docs/models/moss-mova-1.1) — 限时免费，不扣积分，文本或首尾帧生成4-15秒带声音MP4。（截止 未注明）
 - [ZCode 圣诞送 1 亿 GLM-5.4 Token](https://x.com/zcode_ai/status/2136417258276569553) — 每账号 1 亿 Token，首轮 12月25日21时已开，第二轮 12月27日0时。最新版 App 内弹窗领取，Start Plan 使用，12月28日09时失效。（截止 2026-12-27）
 - [You.com免费100美元搜索额度](https://you.com/platform) — 注册10美元，绑GitHub或工作邮箱验证再得90美元（截止 未注明）
@@ -81,6 +49,49 @@
 - [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
 - [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 - [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
+
+## 云算力
+
+- [Solare 新加坡免费服务器 1核5GB补货](https://me.solare.cc) — 新加坡节点免费机补货：1核/5GB内存/25GB磁盘，免绑卡，库存靠抢（截止 未注明，抢完为止）
+- [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
+- [Simafri 免费 VPS 免绑卡带 root](https://www.simafri.com/en/free-vps/) — 0.5 vCPU/512MB内存/3GB NVMe，root+Docker，署名保留期间无到期日。（截止 未注明）
+- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
+- [Maxlayer 新用户送 100 美元云额度免绑卡](https://maxlayer.cloud/campaign/try-max) — 邮箱验证到账 100 美元，30 天有效，可部署应用和数据库（截止 未注明，领后30天）
+- [Google Cloud 对话智能体送 1600 美元赠金](https://cloud.google.com/products/conversational-agents/pricing) — 新用户首次使用自动激活，Flows 600 美元 + Playbooks 1000 美元，一年有效（截止 长期）
+- [Heroku 学生每月 13 美元额度 × 24 个月](https://www.heroku.com/github-students/) — GitHub 学生包成员领平台额度，可开不休眠 Basic 应用（截止 长期）
+- [AWS Free Plan 最高 200 美元额度](https://aws.amazon.com/free) — 注册送 100 美元，做任务再得最高 100 美元，6 个月有效（截止 长期）
+- [Google Cloud 永久免费 e2-micro](https://cloud.google.com/free) — Always Free：2 共享核 1G + 30G 盘，永久免费，仅美国三区（截止 长期）
+- [腾讯云 OpenClaw 服务器免费一个月](https://cloud.tencent.com/act/pro/datamigration) — 腾讯云数据迁移活动，OpenClaw 服务器免费一个月，迁移成功再续三个月（截止 未注明，每日限量）
+- [Azure 学生档 100 美元额度免绑卡](https://azure.microsoft.com/en-us/free/students) — 学校邮箱验证学生身份，100 美元额度 12 个月，含免费 B1s 虚拟机 750 小时/月（截止 常驻免费档）
+- [Lightning AI 免费 Studio](https://platform.lightning.ai/sign-in) — 免费 CPU Studio 约 4 核 15G，50G 持久存储，免绑卡（截止 未注明）
+- [InstaBox 免费云电脑 4 核 8G](https://instabox.sh/docs/account/pricing) — 免费档 1 台 4 vCPU / 8GiB，20GiB 存储，100GiB 月流量，Debian root / Docker / SSH（截止 常驻免费档）
+- [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
+- [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
+- [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
+
+## 话费流量
+
+- [移动周二话费券 随机1-9元充送券](https://linux.do/t/topic/3447062) — 移动App「灵犀」发「跨年领好券」，随机1-9元话费充送券，限量70万份（截止 未注明，限量发完为止）
+- [Talkatone 免费美国手机号](https://www.talkatone.com/) — Wi-Fi 免费拿美国号，偶尔发消息保活（截止 长期）
+- [TextNow 免费美国 +1 手机号](https://www.textnow.com/) — 装 App 或网页连 Wi-Fi 送美加号，收发短信（截止 长期）
+- [年底过期积分短信兑话费（移动/联通/电信）](https://linux.do/t/topic/3405684) — 三家运营商积分年底过期，短信指令直接兑话费（截止 2026-12-31）
+- [中国广电每月 50GB 流量](https://www.10099.com.cn/) — 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准）（截止 2026-12-31）
+- [联通APP今日10点送话费 满200减50](https://new.xianbao.fun/kanong/7900532.html) — 今日10:00开抢：满200减50、满100减10、满20减2（截止 2026-12-28 今日10:00开抢）
+
+## 游戏限免
+
+- [Epic《DEATHLOOP》免费领](https://store.epicgames.com/p/deathloop) — 原价59.99美元，免费至12月27日00时。（截止 2026-12-27）
+- [GOG《Memoria》免费领](https://www.gog.com/game/memoria) — 奇幻点击冒险，领取后进 GOG 库，截止12月28日22时。（截止 2026-12-28）
+- [Epic免费游戏《Sea of Stars: Sunset Edition》](https://store.epicgames.com/zh-CN/p/sea-of-stars-sunset-edition-c9cf97) — 原价34.99美元，免费至2026-12-26 00:00（截止 2026-12-26 00:00）
+- [Epic免费游戏《Courier of the Dead》](https://store.epicgames.com/zh-CN/free-games) — 原价6.99美元，免费至2027-01-03（截止 2027-01-03）
+- [《降世神通：传奇》塔加 DLC 免费](https://store.steampowered.com) — 各平台商店免费领取塔加 DLC，原价 6.99 美元，永久保留（截止 2026-12-27）
+- [Steam 两款独立游戏限时免费](https://store.steampowered.com) — 《Farmer Pug Dash》和《Escape Initiative》免费入库，12 月 24 日恢复 2.99 美元（截止 2026-12-24）
+- [Steam《掠食 Prey》免费 Key](https://gaming.lenovo.com) — 联想 Legion 社区送 9500 个 Steam Key，原价 29.99 美元，先到先得（截止 2026-12-24 01:00 开始，领完为止）
+- [Epic《Fortune Seller》免费领取](https://store.epicgames.com/p/fortune-seller-218103) — 圣诞神秘游戏第 8 款，哥特风肉鸽开店，原价 6.99 美元（截止 2026-12-25 00:00）
+- [GOG《环形帝国》限时免费](https://www.gog.com/en/games?priceRange=0,0&discounted=true) — 冬季特卖赠送 RTS《环形帝国》，原价 10 美元，DRM-free（截止 2026-12-21）
+- [Steam《The Forest Watches》永久免费](https://store.steampowered.com/app/4180230/) — 第一人称心理恐怖，原价 2.99 美元，开发者宣布永久免费，约30分钟通关（截止 永久免费）
+- [Epic《Monument Valley 3》免费领取](https://store.epicgames.com/p/monument-valley-3-e8f642) — 视错觉解谜名作，原价 14.99 美元，限时免费入库（截止 2026-12-29 00:00）
+- [Epic《Alien: Isolation》免费领取](https://store.epicgames.com/p/alien-isolation) — 经典生存恐怖，原价 39.99 美元，限时免费入库（截止 2026-12-30 00:00）
 
 ## 会员限免
 
@@ -133,14 +144,6 @@
 - [1TempMail EDU 临时教育邮箱](https://1tempmail.com/edu-mail/) — 免注册一键生成 .edu.kg 临时邮箱，7 天有效期并自动刷新收件箱，零门槛过常规教育试用（截止 常驻免费档）
 - [EduTempMail 中文临时教育邮箱](https://tempmail.edu.gr/zh/) — 打开即用的 .edu.gr 临时教育收件箱，纯中文界面操作零门槛，适合短时接收验证码（截止 常驻免费档）
 - [EU.org 免费教育三级域 (edu.eu.org)](https://nic.eu.org/) — 免费申请专属 edu.eu.org 域名，过审后接入 Cloudflare 邮箱路由即可无限自建 @xxx.edu.eu.org 别名邮局（截止 未注明）
-
-## 话费流量
-
-- [Talkatone 免费美国手机号](https://www.talkatone.com/) — Wi-Fi 免费拿美国号，偶尔发消息保活（截止 长期）
-- [TextNow 免费美国 +1 手机号](https://www.textnow.com/) — 装 App 或网页连 Wi-Fi 送美加号，收发短信（截止 长期）
-- [年底过期积分短信兑话费（移动/联通/电信）](https://linux.do/t/topic/3405684) — 三家运营商积分年底过期，短信指令直接兑话费（截止 2026-12-31）
-- [中国广电每月 50GB 流量](https://www.10099.com.cn/) — 中国广电 5G 用户每月领 50GB 通用流量（活动细则以官方为准）（截止 2026-12-31）
-- [联通APP今日10点送话费 满200减50](https://new.xianbao.fun/kanong/7900532.html) — 今日10:00开抢：满200减50、满100减10、满20减2（截止 2026-12-28 今日10:00开抢）
 
 ## 域名
 
