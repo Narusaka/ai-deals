@@ -155,3 +155,8 @@
 - [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
 - [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
 - [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
+
+## 补充：领 Token
+
+- [硅基流动新用户共 ¥32 代金券（含邀请链接）](https://cloud.siliconflow.cn/i/R9ROBqfm) — 注册实名共 ¥32：认证专享礼 ¥16 活动中心手动领取 + 邀请券 ¥16 自动到账，PC 端实名（截止 2026-12-31，到期后可移除）。官方核验：https://www.siliconflow.cn/developer-talk/od7wj9rr23p95uhihmhrombp
+
