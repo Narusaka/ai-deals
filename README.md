@@ -1,24 +1,13 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 109 条活动
+在线站点：https://sitohsu.com · 共 110 条活动
 
 觉得有用给个 Star ⭐
 
 
-## 域名
-
-- [HapDNS 免费二级域名一年](https://hapdns.com) — 开放后缀普通前缀免费注册1年，可委派自己NS（截止 ）
-- [GoDaddy 学生免费 .com 域名两年](https://www.godaddy.com/en/godaddy-for-good/empower) — 参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡（截止 长期）
-- [GitHub 学生包免费域名一年](https://education.github.com/pack) — 学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益（截止 常驻免费档）
-- [Yunamo 终身免费域名](https://yunamo.com/domains) — 免费领取终身子域名，可托管到 Cloudflare（截止 每月 16 日优惠码日）
-- [Northwest 免费域名 + 免费电话线](https://accounts.northwestregisteredagent.com) — 免费注册 .com 域名一年，续费免费，另送免费电话线路（截止 未注明）
-- [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
-- [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
-- [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
-- [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
-
 ## 云算力
 
+- [Freestyle 免费Linux云主机 每月200核小时](https://www.freestyle.sh/) — 单台最高4核8G32G，最多10台，每月200核小时+50GB流量（截止 ）
 - [KmerHosting 法国免费VPS 256MB候补](https://kmerhosting.com/docs/services/free-vps) — 1核/256MB/3GB/月3GB流量，法国LXC，免绑卡候补审核（截止 ）
 - [Solare 新加坡免费服务器 1核5GB补货](https://me.solare.cc) — 新加坡节点免费机补货：1核/5GB内存/25GB磁盘，免绑卡，库存靠抢（截止 未注明，抢完为止）
 - [Devsky 巴黎免费 VPS 4核8GB](https://devsky.cloud) — 巴黎 4 vCPU/8GB/30GB SSD，每账号第一台免费，共享IPv4。（截止 未注明）
@@ -36,6 +25,18 @@
 - [NeoHeberg 免费 VPS](https://neoheberg.fr/fr/prices) — 法国公益组织免费 VPS，512MB / 5GB / 每月 250GB 流量（截止 未注明，库存常满）
 - [Oracle Cloud 永久免费 ARM 2 核 12G](https://www.oracle.com/cloud/free/) — Always Free：2 OCPU / 12GB ARM 实例 + 200GB 块存储 + 2 台 AMD 微型机（截止 常驻免费档）
 - [魔搭新注册 ADP 送 100 小时 AMD GPU Notebook](https://modelscope.cn/events/247/) — AMD×魔搭开发者激励计划2.0，符合条件新注册ADP发100小时AMD GPU Notebook时长（截止 未注明）
+
+## 域名
+
+- [HapDNS 免费二级域名一年](https://hapdns.com) — 开放后缀普通前缀免费注册1年，可委派自己NS（截止 ）
+- [GoDaddy 学生免费 .com 域名两年](https://www.godaddy.com/en/godaddy-for-good/empower) — 参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡（截止 长期）
+- [GitHub 学生包免费域名一年](https://education.github.com/pack) — 学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益（截止 常驻免费档）
+- [Yunamo 终身免费域名](https://yunamo.com/domains) — 免费领取终身子域名，可托管到 Cloudflare（截止 每月 16 日优惠码日）
+- [Northwest 免费域名 + 免费电话线](https://accounts.northwestregisteredagent.com) — 免费注册 .com 域名一年，续费免费，另送免费电话线路（截止 未注明）
+- [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
+- [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
+- [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
+- [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
 
 ## 领 Token
 
