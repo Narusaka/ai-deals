@@ -1,5 +1,60 @@
 [
  {
+  "id": "amd-token-factory-daily-free",
+  "title": "AMD Token Factory 每日免费API额度",
+  "cat": "领 Token",
+  "cats": [
+   "领 Token"
+  ],
+  "desc": "AMD中国 Radeon Cloud：每日5 pts免费调DeepSeek/GLM/Qwen/MiMo等模型",
+  "url": "https://developer.amd.com.cn/radeon/tokenfactory",
+  "deadline": "2027-01-03",
+  "note": "免绑卡，每天00:00重置；新用户活动期至2027-01-03",
+  "date": "2026-12-29",
+  "added": "2026-12-29",
+  "icon": "amd-com",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "内容：AMD 中国 Radeon Cloud 的 Token Factory，注册领 API Key 后免费调用 DeepSeek、GLM、Qwen、MiMo 等一批模型（来源帖称 18 个），OpenAI 兼容接口。额度每天北京时间 00:00 重置，每日 5 pts 用量点数（**不是 5 美元**）。领取：注册 AMD 中国站账号，先兑换免费额度再建 Key，免绑卡。**限制：新用户活动期至 2027-01-03，之后基础档额度可能降低；试用性质，禁止生产用途和转售**。避坑：每日重置、越早开通能用天数越多；Key 不要外泄，模型清单与点数消耗以官方页为准。来源：https://linux.do/t/topic/3446879"
+ },
+ {
+  "id": "solare-sg-free-server",
+  "title": "Solare 新加坡免费服务器 1核5GB补货",
+  "cat": "云算力",
+  "cats": [
+   "云算力"
+  ],
+  "desc": "新加坡节点免费机补货：1核/5GB内存/25GB磁盘，免绑卡，库存靠抢",
+  "url": "https://me.solare.cc",
+  "deadline": "未注明，抢完为止",
+  "note": "免绑卡，一人一号，免费无保障",
+  "date": "2026-12-29",
+  "added": "2026-12-29",
+  "icon": "solare-cc",
+  "tags": [
+   "免绑卡"
+  ],
+  "detail": "规格：新加坡节点，拉满配置 1 核、5GB 内存、25GB 磁盘，免绑卡。领取：邮箱注册 me.solare.cc 后在控制台创建免费机，实时库存需登录后看，公开页无法核实。**限制：一人一号，免费档无保障，库存靠抢、截止未注明**。避坑：别放重要数据，重要服务别只靠它；创建时看清选的是免费档，别误开付费配置。来源：https://linux.do/t/topic/3446634"
+ },
+ {
+  "id": "china-mobile-tuesday-coupon-20261229",
+  "title": "移动周二话费券 随机1-9元充送券",
+  "cat": "话费流量",
+  "cats": [
+   "话费流量"
+  ],
+  "desc": "移动App「灵犀」发「跨年领好券」，随机1-9元话费充送券，限量70万份",
+  "url": "https://linux.do/t/topic/3447062",
+  "deadline": "未注明，限量发完为止",
+  "note": "需移动号码，12月29日10:00开始；去领取为来源帖，官方入口在移动App内",
+  "date": "2026-12-29",
+  "added": "2026-12-29",
+  "icon": "china-mobile-10086",
+  "tags": [],
+  "detail": "领取：中国移动 App 底部打开「灵犀」AI 助手，发送「跨年领好券」，随机得 1-9 元话费充送券（黑号可能是 0.5 元兑换券），限量 70 万份，2026-12-29 10:00 开始，建议提前卡点。**门槛：需移动号码并在移动 App 内操作；这是充送券，使用时可能需要充值，具体充值门槛未注明，以 App 页面为准**。避坑：截止时间未注明、发完为止；领券前先看清券面使用条件，不需要的充值别为了小额券硬充。来源帖见去领取链接，官方入口在移动 App 内、无公开直达链接。"
+ },
+ {
   "id": "devsky-free-vps",
   "title": "Devsky 巴黎免费 VPS 4核8GB",
   "cat": "云算力",
