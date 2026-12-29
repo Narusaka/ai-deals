@@ -1,9 +1,21 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 108 条活动
+在线站点：https://sitohsu.com · 共 109 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 域名
+
+- [HapDNS 免费二级域名一年](https://hapdns.com) — 开放后缀普通前缀免费注册1年，可委派自己NS（截止 ）
+- [GoDaddy 学生免费 .com 域名两年](https://www.godaddy.com/en/godaddy-for-good/empower) — 参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡（截止 长期）
+- [GitHub 学生包免费域名一年](https://education.github.com/pack) — 学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益（截止 常驻免费档）
+- [Yunamo 终身免费域名](https://yunamo.com/domains) — 免费领取终身子域名，可托管到 Cloudflare（截止 每月 16 日优惠码日）
+- [Northwest 免费域名 + 免费电话线](https://accounts.northwestregisteredagent.com) — 免费注册 .com 域名一年，续费免费，另送免费电话线路（截止 未注明）
+- [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
+- [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
+- [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
+- [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
 
 ## 云算力
 
@@ -145,14 +157,3 @@
 - [1TempMail EDU 临时教育邮箱](https://1tempmail.com/edu-mail/) — 免注册一键生成 .edu.kg 临时邮箱，7 天有效期并自动刷新收件箱，零门槛过常规教育试用（截止 常驻免费档）
 - [EduTempMail 中文临时教育邮箱](https://tempmail.edu.gr/zh/) — 打开即用的 .edu.gr 临时教育收件箱，纯中文界面操作零门槛，适合短时接收验证码（截止 常驻免费档）
 - [EU.org 免费教育三级域 (edu.eu.org)](https://nic.eu.org/) — 免费申请专属 edu.eu.org 域名，过审后接入 Cloudflare 邮箱路由即可无限自建 @xxx.edu.eu.org 别名邮局（截止 未注明）
-
-## 域名
-
-- [GoDaddy 学生免费 .com 域名两年](https://www.godaddy.com/en/godaddy-for-good/empower) — 参与院校 18 岁以上学生领免费 .com 域名两年，免绑卡（截止 长期）
-- [GitHub 学生包免费域名一年](https://education.github.com/pack) — 学生验证通过后可领 .me、.TECH、.dev 等域名免费一年，另含大量开发工具权益（截止 常驻免费档）
-- [Yunamo 终身免费域名](https://yunamo.com/domains) — 免费领取终身子域名，可托管到 Cloudflare（截止 每月 16 日优惠码日）
-- [Northwest 免费域名 + 免费电话线](https://accounts.northwestregisteredagent.com) — 免费注册 .com 域名一年，续费免费，另送免费电话线路（截止 未注明）
-- [EU.org 免费二级域名](https://nic.eu.org/) — 免费申请 yourname.eu.org 永久二级域名，无年费，可托管到 Cloudflare（截止 未注明）
-- [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
-- [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
-- [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
