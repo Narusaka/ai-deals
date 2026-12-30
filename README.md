@@ -1,9 +1,51 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 113 条活动
+在线站点：https://sitohsu.com · 共 114 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 会员限免
+
+- [Makispace 终身 Pro 新年免费领](https://makispace-app.github.io/newyear) — iPhone/iPad 相册清理，终身 Pro 免费，限前 200 人（截止 2027-01-10）
+- [Infuse 节日抽奖：Pro 终身/年卡](https://firecore.com/giveaway) — Firecore 官方抽奖：10×Infuse Pro 终身+25×Pro 年卡，另3×Apple TV 4K（截止 2027-01-01 14:59）
+- [千问办公28+98会员免费领](https://qwenwork.cn/) — 发消息领28元礼包，绑电商商家领98元会员2000积分（截止 2026-12-31）
+- [ChatGPT Business首月0元5席位](https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H) — 5个标准席位首月0元，省125美元，含Codex（截止 未注明）
+- [WorkBuddy Hy4.1 Flash限免到1月底](https://www.workbuddy.ai/) — 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用（截止 2027-01-31）
+- [CapCut AI 大赛免费30000积分跑Seedance](https://adcawards.org/ai-filmmaking-capcut-ai/) — ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频（截止 2027-02-20）
+- [Croli 免费 9100 积分跑 Opus](https://croli.net) — 注册100+装客户端2000+签到100/天+前7天1000/天（截止 公测期）
+- [Termius 学生免费 Pro+Team 全部功能](https://termius.com/education) — GitHub 学生包免费 SSH 客户端，多设备同步（截止 长期）
+- [Grok for Builders 免费 Ultra 会员](https://grok.com/builders) — 开发者/开源维护者申请，每月 200 美元 Ultra（截止 长期）
+- [Grok for Startups 半年免费额度](https://grok.com/startups) — 有产品官网+同域名邮箱就能申请，人工审核（截止 长期）
+- [听课免费领 1 个月 Claude Max](https://luma.com/elt7174s) — Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码（截止 2027-01-08）
+- [Revolut 免费送 ChatGPT Go 3-12 个月](https://help.revolut.com/help/profile-and-plan/my-plan-benefits/promotions-and-free-trials/question-chatgpt-3m-promotion/) — 免费账户 3 个月，Metal/Ultra 12 个月，Ultra 还送好友一年（截止 2027-07-29）
+- [Master.dev 学生免费 6 个月前端课程](https://frontendmasters.com/welcome/github-student-developers/) — GitHub 学生包免费学 HTML/CSS/JS/React/Vue 全部课程（截止 长期）
+- [GitHub 学生免费 Copilot Pro](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) — 验证学生身份免费使用 Copilot，激活可能等几天（截止 长期）
+- [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
+- [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
+- [Claude Pro 免费体验 7 天（邀请）](https://support.claude.com/en/articles/19096155) — Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领（截止 未注明）
+- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
+- [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
+- [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
+- [Datadog 学生版免费两年（GitHub 学生包）](https://studentpack.datadoghq.com) — 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡（截止 长期）
+- [1Password 学生免费（GitHub 学生包）](https://education.github.com/pack) — 密码管理器含 Developer Tools，GitHub 学生包成员免费领（截止 长期）
+- [Figma 教育版免费 Professional 档](https://www.figma.com/education/) — 学生验证教育身份免费 Pro 档，含 Figma Make AI 工具（截止 长期）
+- [JetBrains 学生包免费 10 款 IDE 完整版](https://www.jetbrains.com/academy/student-pack/) — IntelliJ IDEA、PyCharm 等完整版，在读免费，免绑卡（截止 长期）
+- [Notion 个人教育版学生免费](https://www.notion.com/en-gb/help/notion-for-education) — 高校学生凭学校邮箱免费升级 Notion Education Plan（截止 长期）
+- [Gear 浏览器 Pro 一年免费](https://apps.apple.com/app/id1458962238) — iOS 极客浏览器七周年送 1000 枚一年 Pro 兑换码，支持扩展和油猴脚本（截止 2027-01-01）
+- [开源维护者免费 6 个月 ChatGPT Pro](https://developers.openai.com/community/codex-for-oss) — OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro（截止 未注明）
+- [X Premium 蓝V 14 天免费试用](https://x.com/i/premium_sign_up) — 月付 Premium 档 14 天免费试用，含蓝V认证权益（截止 未注明）
+- [Qoder 开源贡献者免费 1 个月 Ultra](https://qoder.com/zh/open-source-activity) — 免费 1 个月 Ultra，20,000 Credits，价值约 $200（截止 未注明）
+- [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
+- [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
+- [Goodnotes 极速版永久会员](https://growth.goodnotes-app.cn/s/m) — 永久特别会员活动（截止 未注明）
+- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
+- [Keepr Pro Lifetime 终生版 0 美元](https://apps.apple.com/us/app/keepr-video-photo-organizer/id6805253423) — 美区 App Store 内购 Keepr Pro Lifetime 现价 0.00 美元，滑动整理照片视频（截止 未注明）
+- [Three Routes Lifetime Pro 终生版免费](https://apps.apple.com/app/id6823810305) — 跑步步行骑行路线规划App，Lifetime Pro内购现价0美元，免费至12月31日（截止 2026-12-31）
+- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
+- [O&O AutoBackup 8 假期赠送完整版](https://www.oo-software.com/en/special/holiday-gift) — 自动备份工具完整版免费，1台PC无订阅，价值19.90欧元（截止 未注明）
+- [Astra 学生档免费 6 个月 Pro 网站防护](https://www.getastra.com/github-student-developer-pack) — GitHub 学生包免费 Pro：网站防火墙、恶意代码扫描、漏洞审计，免绑卡（截止 长期）
+- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 
 ## 领 Token
 
@@ -50,47 +92,6 @@
 - [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
 - [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 - [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
-
-## 会员限免
-
-- [Infuse 节日抽奖：Pro 终身/年卡](https://firecore.com/giveaway) — Firecore 官方抽奖：10×Infuse Pro 终身+25×Pro 年卡，另3×Apple TV 4K（截止 2027-01-01 14:59）
-- [千问办公28+98会员免费领](https://qwenwork.cn/) — 发消息领28元礼包，绑电商商家领98元会员2000积分（截止 2026-12-31）
-- [ChatGPT Business首月0元5席位](https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H) — 5个标准席位首月0元，省125美元，含Codex（截止 未注明）
-- [WorkBuddy Hy4.1 Flash限免到1月底](https://www.workbuddy.ai/) — 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用（截止 2027-01-31）
-- [CapCut AI 大赛免费30000积分跑Seedance](https://adcawards.org/ai-filmmaking-capcut-ai/) — ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频（截止 2027-02-20）
-- [Croli 免费 9100 积分跑 Opus](https://croli.net) — 注册100+装客户端2000+签到100/天+前7天1000/天（截止 公测期）
-- [Termius 学生免费 Pro+Team 全部功能](https://termius.com/education) — GitHub 学生包免费 SSH 客户端，多设备同步（截止 长期）
-- [Grok for Builders 免费 Ultra 会员](https://grok.com/builders) — 开发者/开源维护者申请，每月 200 美元 Ultra（截止 长期）
-- [Grok for Startups 半年免费额度](https://grok.com/startups) — 有产品官网+同域名邮箱就能申请，人工审核（截止 长期）
-- [听课免费领 1 个月 Claude Max](https://luma.com/elt7174s) — Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码（截止 2027-01-08）
-- [Revolut 免费送 ChatGPT Go 3-12 个月](https://help.revolut.com/help/profile-and-plan/my-plan-benefits/promotions-and-free-trials/question-chatgpt-3m-promotion/) — 免费账户 3 个月，Metal/Ultra 12 个月，Ultra 还送好友一年（截止 2027-07-29）
-- [Master.dev 学生免费 6 个月前端课程](https://frontendmasters.com/welcome/github-student-developers/) — GitHub 学生包免费学 HTML/CSS/JS/React/Vue 全部课程（截止 长期）
-- [GitHub 学生免费 Copilot Pro](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) — 验证学生身份免费使用 Copilot，激活可能等几天（截止 长期）
-- [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
-- [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
-- [Claude Pro 免费体验 7 天（邀请）](https://support.claude.com/en/articles/19096155) — Max/Ultra 用户有额外 Guest Pass，未订阅过的找朋友领（截止 未注明）
-- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
-- [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
-- [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
-- [Datadog 学生版免费两年（GitHub 学生包）](https://studentpack.datadoghq.com) — 服务器与应用监控：10 台主机、500GB 日志/月，免绑卡（截止 长期）
-- [1Password 学生免费（GitHub 学生包）](https://education.github.com/pack) — 密码管理器含 Developer Tools，GitHub 学生包成员免费领（截止 长期）
-- [Figma 教育版免费 Professional 档](https://www.figma.com/education/) — 学生验证教育身份免费 Pro 档，含 Figma Make AI 工具（截止 长期）
-- [JetBrains 学生包免费 10 款 IDE 完整版](https://www.jetbrains.com/academy/student-pack/) — IntelliJ IDEA、PyCharm 等完整版，在读免费，免绑卡（截止 长期）
-- [Notion 个人教育版学生免费](https://www.notion.com/en-gb/help/notion-for-education) — 高校学生凭学校邮箱免费升级 Notion Education Plan（截止 长期）
-- [Gear 浏览器 Pro 一年免费](https://apps.apple.com/app/id1458962238) — iOS 极客浏览器七周年送 1000 枚一年 Pro 兑换码，支持扩展和油猴脚本（截止 2027-01-01）
-- [开源维护者免费 6 个月 ChatGPT Pro](https://developers.openai.com/community/codex-for-oss) — OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro（截止 未注明）
-- [X Premium 蓝V 14 天免费试用](https://x.com/i/premium_sign_up) — 月付 Premium 档 14 天免费试用，含蓝V认证权益（截止 未注明）
-- [Qoder 开源贡献者免费 1 个月 Ultra](https://qoder.com/zh/open-source-activity) — 免费 1 个月 Ultra，20,000 Credits，价值约 $200（截止 未注明）
-- [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
-- [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
-- [Goodnotes 极速版永久会员](https://growth.goodnotes-app.cn/s/m) — 永久特别会员活动（截止 未注明）
-- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
-- [Keepr Pro Lifetime 终生版 0 美元](https://apps.apple.com/us/app/keepr-video-photo-organizer/id6805253423) — 美区 App Store 内购 Keepr Pro Lifetime 现价 0.00 美元，滑动整理照片视频（截止 未注明）
-- [Three Routes Lifetime Pro 终生版免费](https://apps.apple.com/app/id6823810305) — 跑步步行骑行路线规划App，Lifetime Pro内购现价0美元，免费至12月31日（截止 2026-12-31）
-- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
-- [O&O AutoBackup 8 假期赠送完整版](https://www.oo-software.com/en/special/holiday-gift) — 自动备份工具完整版免费，1台PC无订阅，价值19.90欧元（截止 未注明）
-- [Astra 学生档免费 6 个月 Pro 网站防护](https://www.getastra.com/github-student-developer-pack) — GitHub 学生包免费 Pro：网站防火墙、恶意代码扫描、漏洞审计，免绑卡（截止 长期）
-- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
 
 ## 游戏限免
 
