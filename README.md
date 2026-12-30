@@ -1,9 +1,55 @@
 # AI 羊毛站
 
-在线站点：https://sitohsu.com · 共 112 条活动
+在线站点：https://sitohsu.com · 共 113 条活动
 
 觉得有用给个 Star ⭐
 
+
+## 领 Token
+
+- [书生·端砚 TokenPlan 免费 API 额度](https://discovery.intern-ai.org.cn/token-plan/home) — 上海人工智能实验室端砚：DeepSeek/GLM/Qwen 等模型免费额度，可接 Claude Code/Codex（截止 ）
+- [AMD Token Factory 每日免费API额度](https://developer.amd.com.cn/radeon/tokenfactory) — AMD中国 Radeon Cloud：每日5 pts免费调DeepSeek/GLM/Qwen/MiMo等模型（截止 2027-01-03）
+- [MOSS-MOVA-1.1 限时 0 积分视频生成](https://platform.moss.cn/en/docs/models/moss-mova-1.1) — 限时免费，不扣积分，文本或首尾帧生成4-15秒带声音MP4。（截止 未注明）
+- [ZCode 圣诞送 1 亿 GLM-5.4 Token](https://x.com/zcode_ai/status/2136417258276569553) — 每账号 1 亿 Token，首轮 12月25日21时已开，第二轮 12月27日0时。最新版 App 内弹窗领取，Start Plan 使用，12月28日09时失效。（截止 2026-12-27）
+- [You.com免费100美元搜索额度](https://you.com/platform) — 注册10美元，绑GitHub或工作邮箱验证再得90美元（截止 未注明）
+- [千问办公28+98会员免费领](https://qwenwork.cn/) — 发消息领28元礼包，绑电商商家领98元会员2000积分（截止 2026-12-31）
+- [ChatGPT Business首月0元5席位](https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H) — 5个标准席位首月0元，省125美元，含Codex（截止 未注明）
+- [WorkBuddy Hy4.1 Flash限免到1月底](https://www.workbuddy.ai/) — 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用（截止 2027-01-31）
+- [Nutrient 文档抽取API送500美元额度](https://www.nutrient.io/api/data-extraction-api/credits-promo/) — 云端Data Extraction API，发票扫描件抽结构化数据（截止 领取后3个月）
+- [支付宝AI福利社8家打包送Tokens](https://www.alipay.com/) — 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领（截止 2026-12-28）
+- [CapCut AI 大赛免费30000积分跑Seedance](https://adcawards.org/ai-filmmaking-capcut-ai/) — ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频（截止 2027-02-20）
+- [OpenAI 数据共享每天最高1100万免费Tokens](https://platform.openai.com/settings/organization/data-controls/sharing) — 允许OpenAI用指定项目数据改进模型，换每日免费额度（截止 长期）
+- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
+- [Croli 免费 9100 积分跑 Opus](https://croli.net) — 注册100+装客户端2000+签到100/天+前7天1000/天（截止 公测期）
+- [Grok for Builders 免费 Ultra 会员](https://grok.com/builders) — 开发者/开源维护者申请，每月 200 美元 Ultra（截止 长期）
+- [Grok for Startups 半年免费额度](https://grok.com/startups) — 有产品官网+同域名邮箱就能申请，人工审核（截止 长期）
+- [听课免费领 1 个月 Claude Max](https://luma.com/elt7174s) — Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码（截止 2027-01-08）
+- [Revolut 免费送 ChatGPT Go 3-12 个月](https://help.revolut.com/help/profile-and-plan/my-plan-benefits/promotions-and-free-trials/question-chatgpt-3m-promotion/) — 免费账户 3 个月，Metal/Ultra 12 个月，Ultra 还送好友一年（截止 2027-07-29）
+- [GitHub 学生免费 Copilot Pro](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) — 验证学生身份免费使用 Copilot，激活可能等几天（截止 长期）
+- [Inferaft 免费档每天 500 万 DeepSeek tokens](https://inferaft.com/pricing) — 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens（截止 2027-03-30）
+- [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
+- [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
+- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
+- [Neuralwatt 每日约 8100 万 DeepSeek Token](https://portal.neuralwatt.com/pricing) — 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token（截止 2027-03-31）
+- [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
+- [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
+- [商汤 SenseNova Token Plan 公测免费](https://www.sensenova.cn/en/token-plan) — 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型（截止 公测期）
+- [Deepgram 新账号送 200 美元额度](https://deepgram.com/pricing) — 语音 API 新账号送 200 美元免费额度，免绑卡不过期（截止 长期）
+- [开源维护者免费 6 个月 ChatGPT Pro](https://developers.openai.com/community/codex-for-oss) — OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro（截止 未注明）
+- [dl.new 每周 1000 万 DeepSeek Token](https://dl.new/free) — GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡（截止 常驻免费档）
+- [MegaSeek 每日 1 亿 Token](https://megaseek.dev/pricing) — 每天 1 亿免费 tokens，免绑卡，OpenAI 兼容，仅 deepseek-v4.1-flash，UTC 0 点重置（截止 常驻免费档）
+- [Vaaya 免费 API 每日 20 万 Token](https://vaaya.ai/free-llm-api) — GitHub 登录领取，每日 200,000 tokens，30 次/分钟，OpenAI 兼容（截止 常驻免费档）
+- [Keenable 免费搜索 API 额度](https://app.keenable.ai) — 给 AI Agent 用的网页搜索 API，免费额度 $400 / 10 万次请求，免绑卡（截止 常驻免费档）
+- [七牛 Conatus 每日 1 亿 Token](https://qiniu.com/ai/free-models/conatus-2026) — 七牛云 AI 免费模型活动，每日 1 亿 Token（截止 2026-12-31 23:59）
+- [Google AI Studio 免费 Gemini API](https://aistudio.google.com/apikey) — Gemini API 免费层，免绑卡，按模型有每分钟 / 每日请求上限（截止 常驻免费档）
+- [Qoder 开源贡献者免费 1 个月 Ultra](https://qoder.com/zh/open-source-activity) — 免费 1 个月 Ultra，20,000 Credits，价值约 $200（截止 未注明）
+- [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
+- [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
+- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
+- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
+- [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
+- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
+- [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
 
 ## 会员限免
 
@@ -94,51 +140,6 @@
 - [GNAME 免费 .eu.cc 域名（每账号 3 个）](https://www.gname.net/tld-eu-cc.html) — 注册用户每账号 3 个 .eu.cc 免费注册名额，注册与续费均为 0 美元/年（截止 未注明）
 - [NamesLink 免费 .xyz 域名一年](https://www.nameslink.com/hugo/posts/free-domain-students-2026/) — 注册AI建站生成网站预览，预览页领0美元.xyz代金券，首年免费（截止 未注明）
 - [Name.com 学生域名首年免费](https://education.github.com/pack) — GitHub 学生可领一个标准域名首年免费，25+后缀含 .dev/.app/.live，带 Domain Safe（截止 常驻学生福利）
-
-## 领 Token
-
-- [AMD Token Factory 每日免费API额度](https://developer.amd.com.cn/radeon/tokenfactory) — AMD中国 Radeon Cloud：每日5 pts免费调DeepSeek/GLM/Qwen/MiMo等模型（截止 2027-01-03）
-- [MOSS-MOVA-1.1 限时 0 积分视频生成](https://platform.moss.cn/en/docs/models/moss-mova-1.1) — 限时免费，不扣积分，文本或首尾帧生成4-15秒带声音MP4。（截止 未注明）
-- [ZCode 圣诞送 1 亿 GLM-5.4 Token](https://x.com/zcode_ai/status/2136417258276569553) — 每账号 1 亿 Token，首轮 12月25日21时已开，第二轮 12月27日0时。最新版 App 内弹窗领取，Start Plan 使用，12月28日09时失效。（截止 2026-12-27）
-- [You.com免费100美元搜索额度](https://you.com/platform) — 注册10美元，绑GitHub或工作邮箱验证再得90美元（截止 未注明）
-- [千问办公28+98会员免费领](https://qwenwork.cn/) — 发消息领28元礼包，绑电商商家领98元会员2000积分（截止 2026-12-31）
-- [ChatGPT Business首月0元5席位](https://chatgpt.com/?promoCode=WTHH7YCT5WGTRD6H) — 5个标准席位首月0元，省125美元，含Codex（截止 未注明）
-- [WorkBuddy Hy4.1 Flash限免到1月底](https://www.workbuddy.ai/) — 腾讯混元Hy4.1 Flash，WorkBuddy里免费使用（截止 2027-01-31）
-- [Nutrient 文档抽取API送500美元额度](https://www.nutrient.io/api/data-extraction-api/credits-promo/) — 云端Data Extraction API，发票扫描件抽结构化数据（截止 领取后3个月）
-- [支付宝AI福利社8家打包送Tokens](https://www.alipay.com/) — 支付宝搜AI福利社，蚂蚁智谱七牛Kimi千问等打包领（截止 2026-12-28）
-- [CapCut AI 大赛免费30000积分跑Seedance](https://adcawards.org/ai-filmmaking-capcut-ai/) — ADC AI Filmmaking大赛，积分2-3工作日到账，可出4K视频（截止 2027-02-20）
-- [OpenAI 数据共享每天最高1100万免费Tokens](https://platform.openai.com/settings/organization/data-controls/sharing) — 允许OpenAI用指定项目数据改进模型，换每日免费额度（截止 长期）
-- [Google Cloud Express 90天免绑卡 Gemini](https://console.cloud.google.com/expressmode) — 新 Gmail 注册 Express Mode 直接拿 API Key，90天免费（截止 未注明）
-- [Croli 免费 9100 积分跑 Opus](https://croli.net) — 注册100+装客户端2000+签到100/天+前7天1000/天（截止 公测期）
-- [Grok for Builders 免费 Ultra 会员](https://grok.com/builders) — 开发者/开源维护者申请，每月 200 美元 Ultra（截止 长期）
-- [Grok for Startups 半年免费额度](https://grok.com/startups) — 有产品官网+同域名邮箱就能申请，人工审核（截止 长期）
-- [听课免费领 1 个月 Claude Max](https://luma.com/elt7174s) — Anthropic 合作伙伴线上研讨会，参加完发 Max 兑换码（截止 2027-01-08）
-- [Revolut 免费送 ChatGPT Go 3-12 个月](https://help.revolut.com/help/profile-and-plan/my-plan-benefits/promotions-and-free-trials/question-chatgpt-3m-promotion/) — 免费账户 3 个月，Metal/Ultra 12 个月，Ultra 还送好友一年（截止 2027-07-29）
-- [GitHub 学生免费 Copilot Pro](https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students) — 验证学生身份免费使用 Copilot，激活可能等几天（截止 长期）
-- [Inferaft 免费档每天 500 万 DeepSeek tokens](https://inferaft.com/pricing) — 免绑卡用 DeepSeek V4.1 Flash，每天 500 万 tokens（截止 2027-03-30）
-- [Claude 圣诞双倍额度 + 手动重置一次](https://claude.ai/settings/usage) — 5 小时及每周额度消耗减半，含 Claude Code，老用户可手动重置（截止 2027-01-04 08:00）
-- [Claude Duet 每周 500 美元额度](https://claude.ai/duet) — 符合条件的付费账户每周 500 美元 Duet 额度，支持 Opus 5.6（截止 未注明）
-- [Kiro 首次升级付费送 10,000 bonus credits](https://app.kiro.dev/home) — 新账号/现有 Free 用户首次升级付费计划送 10,000 bonus credits，帖子称首月 0 美元（截止 2027-01-01 08:00）
-- [Neuralwatt 每日约 8100 万 DeepSeek Token](https://portal.neuralwatt.com/pricing) — 零月费档每天 100Wh、周末 150Wh，折合周末约 1.2 亿 Token（截止 2027-03-31）
-- [ChatGPT Skydive 每周免费 60 分钟](https://help.openai.com/en/articles/20001753) — Plus/Business 标准席位每周免费 60 分钟，不消耗 Codex 额度（截止 2027-01-03 02:00）
-- [Devin 连 ChatGPT 送 200 美元额度 30 天](https://app.devin.ai/chatgpt) — ChatGPT 付费套餐连 Devin 免绑卡领 200 美元云端额度，含 Bots（截止 2027-01-03）
-- [商汤 SenseNova Token Plan 公测免费](https://www.sensenova.cn/en/token-plan) — 公测期 ¥0/月，SenseNova 6.9 Flash 多模态模型（截止 公测期）
-- [Deepgram 新账号送 200 美元额度](https://deepgram.com/pricing) — 语音 API 新账号送 200 美元免费额度，免绑卡不过期（截止 长期）
-- [开源维护者免费 6 个月 ChatGPT Pro](https://developers.openai.com/community/codex-for-oss) — OpenAI Codex for OSS：核心维护者可申请 6 个月免费 ChatGPT Pro（截止 未注明）
-- [dl.new 每周 1000 万 DeepSeek Token](https://dl.new/free) — GitHub 登录开通免费档，每周 1000 万 DeepSeek tokens，免绑卡（截止 常驻免费档）
-- [MegaSeek 每日 1 亿 Token](https://megaseek.dev/pricing) — 每天 1 亿免费 tokens，免绑卡，OpenAI 兼容，仅 deepseek-v4.1-flash，UTC 0 点重置（截止 常驻免费档）
-- [Vaaya 免费 API 每日 20 万 Token](https://vaaya.ai/free-llm-api) — GitHub 登录领取，每日 200,000 tokens，30 次/分钟，OpenAI 兼容（截止 常驻免费档）
-- [Keenable 免费搜索 API 额度](https://app.keenable.ai) — 给 AI Agent 用的网页搜索 API，免费额度 $400 / 10 万次请求，免绑卡（截止 常驻免费档）
-- [七牛 Conatus 每日 1 亿 Token](https://qiniu.com/ai/free-models/conatus-2026) — 七牛云 AI 免费模型活动，每日 1 亿 Token（截止 2026-12-31 23:59）
-- [Google AI Studio 免费 Gemini API](https://aistudio.google.com/apikey) — Gemini API 免费层，免绑卡，按模型有每分钟 / 每日请求上限（截止 常驻免费档）
-- [Qoder 开源贡献者免费 1 个月 Ultra](https://qoder.com/zh/open-source-activity) — 免费 1 个月 Ultra，20,000 Credits，价值约 $200（截止 未注明）
-- [Replit Pro 免费 2 个月](https://replit.com/holiday-promo-2026) — 节日活动免费 2 个月 Pro（截止 2027-01-01 15:59）
-- [Grok Bot 首月免费](https://x.com/yedabinbinah/status/2135298051057291392) — 首月免费活动（有地区限制）（截止 本周，未注明具体日期）
-- [Kiro Students 学生版免费一年](https://kiro.dev/students/) — 学生免费一年，每月 1,000 credits，免绑卡（截止 未注明）
-- [OpenOrange 免费试用（帖子称共 20 美元额度）](https://openorange.ai/pricing/) — AI工作区免费试用，帖子称注册送10美元、用完再领10美元，免绑卡（截止 未注明）
-- [Unstructured Personal 送 150 美元额度](https://www.unstructured.io/pricing) — 文档图片音视频转结构化数据，一次性150美元免费额度，免绑卡（截止 未注明）
-- [Tesseract 学生版免费一年 Pro AI](https://tesseract.dev/students/) — 学校邮箱验证免费12个月Pro，含Claude Code/Codex月额度，免绑卡（截止 长期）
-- [讯飞星火 X2.6 新用户领 10 亿 Tokens](https://www.xfyun.cn/activities/promotion) — 讯飞开放平台新用户注册免费领星火 X2.6 10亿 Tokens，星辰 MaaS 按量调用（截止 2026-12-31 23:59）
 
 ## 话费流量
 
